@@ -30,6 +30,12 @@ python3 -m http.server 8000
 
 Danach `http://localhost:8000/?folge=001` im Browser aufrufen.
 
+## QR-Karten mit der Webseite scannen
+
+Auf „Karte scannen“ tippen, dann die Kameraberechtigung erteilen und den QR-Code vor die Rückkamera halten. Die Kamera wird erst durch diesen Button gestartet. Zulässig sind die bestehenden Seitenadressen mit `?folge=001` bis `?folge=150`. Nach einem gültigen Scan stoppt der Scanner, gibt die Kamera frei und wählt die Folge aus; ein ungültiger QR-Code wird gemeldet, während der Scanner weiterläuft. „Scanner schließen“, ein erfolgreicher Scan, das Verlassen der Seite oder das Wechseln in einen Hintergrund-Tab stoppt die Kamera.
+
+Der Scanner verwendet die lokal mit GitHub Pages ausgelieferte Bibliothek [html5-qrcode 2.3.9](https://github.com/mebjas/html5-qrcode/tree/v2.3.9), lizenziert unter Apache-2.0. Es wird kein CDN und kein zusätzlicher Server benötigt. Die Bibliothek dokumentiert Safari auf iOS ab Version 15.1 sowie Android-Browserunterstützung. Kamera-Zugriff erfordert HTTPS (GitHub Pages erfüllt dies); Browser fragen beim ersten Start um Erlaubnis. Die normale Smartphone-Kamera bleibt unverändert nutzbar und kann die QR-Adresse direkt öffnen.
+
 ## Smartphone-Kompatibilität
 
-Das Layout verwendet responsive Breiten, große Auswahlfelder und Schaltflächen sowie gut sichtbare Tastaturfokusse. Es ist für Android-Browser und spätere Tests auf iPhone/Safari ausgelegt. Das Öffnen eines Albumlinks über HTTPS nutzt den normalen Browser-/Spotify-App-Linkmechanismus; App-Übergabe und tatsächliche Bedienung sollten auf den jeweiligen Geräten praktisch getestet werden. Spotify entscheidet, ob die App oder der Web-Player geöffnet wird.
+Das Layout verwendet responsive Breiten, große Auswahlfelder und Schaltflächen sowie gut sichtbare Tastaturfokusse. Die Bibliothek dokumentiert Android-Browser und iOS Safari ab 15.1. Die Seitenlogik wurde in einem Desktop-Browser mit simulierten QR-Ergebnissen geprüft; ein echtes Android-/iPhone-Gerät mit Kamera wurde in diesem Änderungslauf nicht getestet. Vor dem Spielen sollte die Kamerafreigabe und App-Übergabe daher auf den Zielgeräten praktisch geprüft werden. Spotify entscheidet, ob die App oder der Web-Player geöffnet wird.

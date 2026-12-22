@@ -25,7 +25,7 @@
    margin: 16px 0 5px;
    font-weight: 650;
   }
-  select, .button {
+  select, button, .button {
    font: inherit;
    padding: 12px;
    width: 100%;
@@ -33,7 +33,7 @@
    border: 1px solid #777;
    border-radius: 8px;
   }
-  .button {
+  button, .button {
    display: block;
    margin-top: 14px;
    background: #171717;
@@ -42,10 +42,11 @@
    text-align: center;
    text-decoration: none;
   }
-  select:focus-visible, .button:focus-visible {
+  select:focus-visible, button:focus-visible, .button:focus-visible {
    outline: 3px solid #777;
    outline-offset: 2px;
   }
+  button:disabled { opacity: .6; cursor: wait; }
   small, .muted { color: #555; }
   #result {
    margin-top: 18px;
@@ -58,6 +59,15 @@
    border-left: 4px solid #222;
    padding-left: 12px;
   }
+  #scannerPanel {
+   margin-top: 14px;
+   padding: 14px;
+   border: 1px solid #777;
+   border-radius: 8px;
+   background: #f7f7f7;
+  }
+  #qrReader { width: 100%; }
+  #scannerStatus { min-height: 1.5em; }
   [hidden] { display: none !important; }
   @media (max-width: 700px) {
    main {
@@ -71,6 +81,13 @@
  <main>
   <h1>Die drei ??? · Hörspielquiz</h1>
   <p class="muted">Wähle einen Spielmodus. Folgentitel und Erscheinungsjahr werden während der Runde nicht angezeigt.</p>
+
+  <button id="openScanner" type="button">Karte scannen</button>
+  <section id="scannerPanel" aria-label="Karten-QR-Code scannen" hidden>
+   <div id="qrReader"></div>
+   <p id="scannerStatus" role="status" aria-live="polite">Kameraberechtigung wird angefragt …</p>
+   <button id="closeScanner" type="button">Scanner schließen</button>
+  </section>
 
   <label for="mode">Spielmodus</label>
   <select id="mode">
@@ -90,6 +107,7 @@
   <p class="warning"><strong>Hinweis:</strong> Die Tracknummer wird bestimmt. Spotify öffnet das Album, nicht automatisch den ausgewählten Track. Es gibt keine Spotify-Katalogabfrage und keine automatische Wiedergabesteuerung.</p>
   <small>Privates Fan-Spiel · keine Verbindung zu Spotify oder den Rechteinhabern.</small>
  </main>
+ <script src="./vendor/html5-qrcode.min.js"></script>
  <script>
   (async () => {
    'use strict';
@@ -98,6 +116,10 @@
    const modeSelect = byId('mode');
    const result = byId('result');
    const openSpotify = byId('openSpotify');
+   const openScannerButton = byId('openScanner');
+   const scannerPanel = byId('scannerPanel');
+   const scannerStatus = byId('scannerStatus');
+   let activeScanner = null;
 
    const response = await fetch('./episodes.json');
    if (!response.ok) {
@@ -122,17 +144,18 @@
     }
 
     episodeNumbers.add(item.episodeNumber);
-    const number = String(item.episodeNumber).padStart(3, '0');
+   }
+   for (let episodeNumber = 1; episodeNumber <= 150; episodeNumber += 1) {
+    const number = String(episodeNumber).padStart(3, '0');
     const option = document.createElement('option');
     option.value = number;
     option.textContent = 'Folge ' + number;
     episodeSelect.append(option);
    }
 
-   const requested = new URLSearchParams(location.search).get('folge');
-   if (/^\d{3}$/.test(requested || '') &&
-       [...episodeSelect.options].some(option => option.value === requested)) {
-    episodeSelect.value = requested;
+   const initialEpisode = getEpisodeNumberFromQr(location.href);
+   if (initialEpisode !== null) {
+    episodeSelect.value = String(initialEpisode).padStart(3, '0');
    }
 
    modeSelect.value = localStorage.getItem('d3-mode') || 'random';
@@ -149,6 +172,32 @@
     } catch {
      return false;
     }
+   }
+
+   function getEpisodeNumberFromQr(value) {
+    let url;
+    try {
+     url = new URL(value);
+    } catch {
+     return null;
+    }
+
+    const canonical = new URL('https://z4rof.github.io/drei-fragezeichen-hitster/');
+    const normalizePath = path => path.replace(/\/+$/, '') || '/';
+    const isCanonicalPage = url.origin === canonical.origin &&
+     normalizePath(url.pathname) === normalizePath(canonical.pathname);
+    const isCurrentPage = url.origin === location.origin &&
+     normalizePath(url.pathname) === normalizePath(location.pathname);
+    const episodeValues = url.searchParams.getAll('folge');
+    const parameterCount = [...url.searchParams.keys()].length;
+    if ((!isCanonicalPage && !isCurrentPage) ||
+        (url.protocol !== 'https:' && !['localhost', '127.0.0.1'].includes(url.hostname)) ||
+        url.username || url.password || url.hash ||
+        parameterCount !== 1 || episodeValues.length !== 1 ||
+        !/^00[1-9]$|^0[1-9]\d$|^1[0-4]\d$|^150$/.test(episodeValues[0])) {
+     return null;
+    }
+    return Number(episodeValues[0]);
    }
 
    function selectTrackNumber(currentEpisode) {
@@ -170,7 +219,8 @@
     openSpotify.removeAttribute('href');
 
     if (!currentEpisode) {
-     result.textContent = 'Die ausgewählte Folge wurde nicht in episodes.json gefunden.';
+     result.textContent = 'Folge ' + episodeSelect.value +
+      ' ist noch nicht in episodes.json eingerichtet.';
      return;
     }
 
@@ -216,6 +266,133 @@
     localStorage.setItem('d3-mode', modeSelect.value);
     renderSelection();
    });
+
+   async function stopActiveScanner(closePanel) {
+    const session = activeScanner;
+    if (!session) {
+     if (closePanel) scannerPanel.hidden = true;
+     openScannerButton.disabled = false;
+     return;
+    }
+
+    if (!session.stopping) {
+     session.cancelled = true;
+     session.stopping = (async () => {
+      if (session.startPromise) {
+       try {
+        await session.startPromise;
+       } catch {
+        // The start failure is reported by the start handler; cleanup still follows.
+       }
+      }
+      if (session.started) {
+       try {
+        await session.scanner.stop();
+       } catch (error) {
+        console.error('Kamera konnte nicht sauber gestoppt werden.', error);
+       }
+       session.started = false;
+      }
+      try {
+       session.scanner.clear();
+      } catch (error) {
+       console.error('Scanner-Ansicht konnte nicht geleert werden.', error);
+      }
+      if (activeScanner === session) activeScanner = null;
+     })();
+    }
+
+    await session.stopping;
+    openScannerButton.disabled = false;
+    if (closePanel) scannerPanel.hidden = true;
+   }
+
+   function startScanner() {
+    if (activeScanner) return;
+    if (!window.isSecureContext && !['localhost', '127.0.0.1'].includes(location.hostname)) {
+     scannerPanel.hidden = false;
+     scannerStatus.textContent =
+      'Die Kamera benötigt eine sichere HTTPS-Verbindung. Öffne die veröffentlichte GitHub-Pages-Adresse.';
+     return;
+    }
+    if (typeof Html5Qrcode === 'undefined') {
+     scannerPanel.hidden = false;
+     scannerStatus.textContent =
+      'Der QR-Scanner konnte nicht geladen werden. Die normale Kamera-App kann die Karte weiterhin öffnen.';
+     return;
+    }
+    if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+     scannerPanel.hidden = false;
+     scannerStatus.textContent =
+      'Dieser Browser unterstützt keinen Kamera-Zugriff auf Webseiten. Nutze HTTPS und einen aktuellen Browser oder die normale Kamera-App.';
+     return;
+    }
+
+    scannerPanel.hidden = false;
+    scannerStatus.textContent = 'Kameraberechtigung wird angefragt …';
+    openScannerButton.disabled = true;
+
+    const session = {
+     scanner: new Html5Qrcode('qrReader', { verbose: false }),
+     startPromise: null,
+     started: false,
+     cancelled: false,
+     accepted: false,
+     stopping: null
+    };
+    activeScanner = session;
+    session.startPromise = session.scanner.start(
+     { facingMode: 'environment' },
+     {
+      fps: 10,
+      qrbox: (width, height) => {
+       const size = Math.floor(Math.min(width, height, 260) * 0.85);
+       return { width: size, height: size };
+      }
+     },
+     decodedText => {
+      if (session.cancelled || session.accepted) return;
+      const episodeNumber = getEpisodeNumberFromQr(decodedText);
+      if (episodeNumber === null) {
+       scannerStatus.textContent =
+        'Das ist kein gültiger Folgen-QR-Code (erwartet wird ?folge=001 bis ?folge=150). Kamera bleibt aktiv.';
+       return;
+      }
+
+      session.accepted = true;
+      scannerStatus.textContent =
+       'Folge ' + String(episodeNumber).padStart(3, '0') + ' erkannt. Kamera wird geschlossen …';
+      stopActiveScanner(true).then(() => {
+       episodeSelect.value = String(episodeNumber).padStart(3, '0');
+       episodeSelect.dispatchEvent(new Event('change'));
+      });
+     },
+     () => {}
+    );
+    session.startPromise.then(() => {
+     session.started = true;
+     if (!session.cancelled) {
+      scannerStatus.textContent = 'Richte die Kamera auf einen Folgen-QR-Code.';
+     } else {
+      stopActiveScanner(true);
+     }
+    }).catch(error => {
+     if (activeScanner !== session) return;
+     const message = error && error.name === 'NotAllowedError'
+      ? 'Kamerazugriff wurde nicht erlaubt. Erlaube den Zugriff im Browser und versuche es erneut.'
+      : 'Kamera konnte nicht gestartet werden. Prüfe die Berechtigung und ob die Seite über HTTPS geöffnet ist.';
+     scannerStatus.textContent = message;
+     stopActiveScanner(false);
+    });
+   }
+
+   openScannerButton.addEventListener('click', startScanner);
+   byId('closeScanner').addEventListener('click', () => stopActiveScanner(true));
+   window.addEventListener('pagehide', () => stopActiveScanner(true));
+   document.addEventListener('visibilitychange', () => {
+    if (document.hidden && activeScanner) stopActiveScanner(true);
+   });
+
    renderSelection();
   })().catch(error => {
    console.error(error);
