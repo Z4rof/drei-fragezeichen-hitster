@@ -5,7 +5,7 @@
       "episodeNumber": 1,
       "title": "und der Super-Papagei",
       "originalReleaseYear": null,
-      "spotifyAlbumUrl": null,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/4N9tvSjWfZXx3eHKblYEWQ?si=lG5hTOsEQA68tGN2sNprHQ",
       "trackCount": 40,
       "tracks": [
         {"trackNumber": 1, "spotifyUrl": null},
@@ -55,8 +55,8 @@
       "verification": {
         "title": "Übernommen aus dem bisherigen Prototyp; noch nicht geprüft",
         "originalReleaseYear": "Noch nicht geprüft",
-        "spotifyAlbumUrl": "Noch nicht geprüft",
-        "trackCount": "40 Tracks laut Nutzerangabe",
+        "spotifyAlbumUrl": "Vom Nutzer bestätigt",
+        "trackCount": "Vom Nutzer bestätigt: 40 Tracks",
         "tracks": "Legacy-Daten: nur der bereitgestellte Link für Track 20; wird von der Album-Auswahl nicht verwendet"
       }
     },
