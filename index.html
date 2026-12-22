@@ -1,3 +1,91 @@
-<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Die drei ??? - Hörspielquiz Pilot</title><style>:root{font-family:system-ui,Arial,sans-serif;color:#151515;background:#f5f5f5}main{max-width:660px;margin:25px auto;padding:20px;background:white;border:2px solid #222;border-radius:14px}h1{font-size:1.6rem}label{display:block;margin:16px 0 5px;font-weight:650}select,input,button{font:inherit;padding:11px;width:100%;box-sizing:border-box;border:1px solid #777;border-radius:8px}button{margin-top:14px;background:#171717;color:white;cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #777}small,.muted{color:#555}#result{margin-top:18px;padding:15px;background:#eee;border-radius:8px}a{color:#111} .warning{border-left:4px solid #222;padding-left:12px}</style></head><body><main><h1>Die drei ??? · Hörspielquiz</h1><p class="muted">Technischer Pilot für Folgen 1–12. Noch keine verifizierten Spotify-Links hinterlegt.</p><label for="mode">Spielmodus</label><select id="mode"><option value="random">Zufälliger mittlerer Teil</option><option value="fixed">Fester mittlerer Teil</option><option value="classic">Folge ab Anfang (Teil 1)</option></select><label for="episode">Karte / Folgennummer</label><select id="episode"></select><button id="play" type="button">Hörprobe auswählen</button><div id="result" aria-live="polite">Bitte einen Modus und eine Folge auswählen.</div><details><summary>Test: Spotify-Links lokal hinterlegen</summary><p>Zum Funktionstest kannst du Spotify-Links für einzelne Teile eingeben. Sie werden nur in diesem Browser gespeichert.</p><label for="part">Teil</label><select id="part"><option value="1">Teil 1</option><option value="2">Teil 2</option><option value="3">Teil 3</option><option value="4">Teil 4</option><option value="5">Teil 5</option></select><label for="link">Spotify-Link</label><input id="link" type="url" placeholder="https://open.spotify.com/track/…"><button id="save" type="button">Link speichern</button><p id="saved" aria-live="polite"></p></details><p class="warning"><strong>Wichtig:</strong> Diese Version öffnet nur einen Spotify-Teil. Sie kann nicht automatisch sekundengenau springen oder die Wiedergabe nach einer festen Zeit stoppen. Titel und Jahr werden beim Spielen bewusst nicht angezeigt.</p><small>Private Fan-Spielidee · keine Verbindung zu Spotify oder den Rechteinhabern.</small></main><script>
-(()=>{'use strict';const titles=['und der Super-Papagei','und der Phantomsee','und der Karpatenhund','und die schwarze Katze','und der Fluch des Rubins','und der sprechende Totenkopf','und der unheimliche Drache','und der grüne Geist','und die rätselhaften Bilder','und die flüsternde Mumie','und das Gespensterschloss','und der seltsame Wecker'];const $=id=>document.getElementById(id);const episode=$('episode'),mode=$('mode'),part=$('part'),link=$('link'),result=$('result');for(let n=1;n<=12;n++){const o=document.createElement('option');o.value=String(n).padStart(3,'0');o.textContent='Folge '+o.value;episode.append(o)}const qs=new URLSearchParams(location.search);const requested=qs.get('folge');if(requested&&/^(00[1-9]|01[0-2])$/.test(requested))episode.value=requested;mode.value=localStorage.getItem('d3-mode')||'random';if(!['random','fixed','classic'].includes(mode.value))mode.value='random';mode.addEventListener('change',()=>localStorage.setItem('d3-mode',mode.value));function key(){return 'd3-link-'+episode.value+'-'+part.value}function update(){link.value=localStorage.getItem(key())||''}episode.addEventListener('change',update);part.addEventListener('change',update);update();$('save').addEventListener('click',()=>{const v=link.value.trim();if(v&&!/^https:\/\/open\.spotify\.com\/(track|episode|album)\/[a-zA-Z0-9]+(?:\?.*)?$/.test(v)){$('saved').textContent='Bitte einen gültigen open.spotify.com-Link verwenden.';return}if(v)localStorage.setItem(key(),v);else localStorage.removeItem(key());$('saved').textContent='Gespeichert für Folge '+episode.value+', Teil '+part.value+'.'});$('play').addEventListener('click',()=>{const choices=mode.value==='classic'?[1]:mode.value==='fixed'?[3]:[2,3,4];const selected=choices[Math.floor(Math.random()*choices.length)];const url=localStorage.getItem('d3-link-'+episode.value+'-'+selected);result.replaceChildren();const p=document.createElement('p');p.textContent='Ausgewählt: Teil '+selected+'.';result.append(p);if(!url){const x=document.createElement('p');x.textContent='Für diesen Teil ist noch kein verifizierter Spotify-Link hinterlegt. Bitte im Testbereich ergänzen.';result.append(x);return}const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.textContent='In Spotify öffnen';result.append(a)});})();
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Die drei ??? - Hörspielquiz Pilot</title><style>:root{font-family:system-ui,Arial,sans-serif;color:#151515;background:#f5f5f5}main{max-width:660px;margin:25px auto;padding:20px;background:white;border:2px solid #222;border-radius:14px}h1{font-size:1.6rem}label{display:block;margin:16px 0 5px;font-weight:650}select,input,button{font:inherit;padding:11px;width:100%;box-sizing:border-box;border:1px solid #777;border-radius:8px}button{margin-top:14px;background:#171717;color:white;cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #777}small,.muted{color:#555}#result{margin-top:18px;padding:15px;background:#eee;border-radius:8px}a{color:#111} .warning{border-left:4px solid #222;padding-left:12px}</style></head><body><main><h1>Die drei ??? · Hörspielquiz</h1><p class="muted">Technischer Pilot. Folgendaten werden separat geladen; Teil-Auswahl und Spotify-Links sind noch nicht verifiziert.</p><label for="mode">Spielmodus</label><select id="mode"><option value="random">Zufälliger mittlerer Teil</option><option value="fixed">Fester mittlerer Teil</option><option value="classic">Folge ab Anfang (Teil 1)</option></select><label for="episode">Karte / Folgennummer</label><select id="episode"></select><button id="play" type="button">Hörprobe auswählen</button><div id="result" aria-live="polite">Bitte einen Modus und eine Folge auswählen.</div><details><summary>Test: Spotify-Links lokal hinterlegen</summary><p>Zum Funktionstest kannst du Spotify-Links für einzelne Teile eingeben. Sie werden nur in diesem Browser gespeichert.</p><label for="part">Teil</label><select id="part"><option value="1">Teil 1</option><option value="2">Teil 2</option><option value="3">Teil 3</option><option value="4">Teil 4</option><option value="5">Teil 5</option></select><label for="link">Spotify-Link</label><input id="link" type="url" placeholder="https://open.spotify.com/track/…"><button id="save" type="button">Link speichern</button><p id="saved" aria-live="polite"></p></details><p class="warning"><strong>Wichtig:</strong> Diese Version öffnet nur einen Spotify-Teil. Sie kann nicht automatisch sekundengenau springen oder die Wiedergabe nach einer festen Zeit stoppen. Titel und Jahr werden beim Spielen bewusst nicht angezeigt.</p><small>Private Fan-Spielidee · keine Verbindung zu Spotify oder den Rechteinhabern.</small></main><script>
+ (async () => {
+  'use strict';
+  const $ = id => document.getElementById(id);
+  const episode = $('episode');
+  const mode = $('mode');
+  const part = $('part');
+  const link = $('link');
+  const result = $('result');
+
+  const response = await fetch('./episodes.json');
+  if (!response.ok) {
+   throw new Error(`Folgendaten konnten nicht geladen werden (${response.status}).`);
+  }
+  const data = await response.json();
+  if (!Array.isArray(data.episodes) || data.episodes.length === 0) {
+   throw new Error('Die Folgendatei hat ein ungültiges Format.');
+  }
+
+  const episodeNumbers = new Set();
+  for (const item of data.episodes) {
+   if (!Number.isInteger(item.episodeNumber) || item.episodeNumber < 1 || item.episodeNumber > 999 ||
+       typeof item.title !== 'string' || !item.title.trim() || episodeNumbers.has(item.episodeNumber)) {
+    throw new Error('Die Folgendatei enthält eine ungültige oder doppelte Folgennummer.');
+   }
+   episodeNumbers.add(item.episodeNumber);
+   const number = String(item.episodeNumber).padStart(3, '0');
+   const option = document.createElement('option');
+   option.value = number;
+   option.textContent = 'Folge ' + number;
+   episode.append(option);
+  }
+
+  const requested = new URLSearchParams(location.search).get('folge');
+  if (/^\d{3}$/.test(requested || '') && [...episode.options].some(option => option.value === requested)) {
+   episode.value = requested;
+  }
+
+  mode.value = localStorage.getItem('d3-mode') || 'random';
+  if (!['random', 'fixed', 'classic'].includes(mode.value)) mode.value = 'random';
+  mode.addEventListener('change', () => localStorage.setItem('d3-mode', mode.value));
+
+  function key() {
+   return 'd3-link-' + episode.value + '-' + part.value;
+  }
+  function update() {
+   link.value = localStorage.getItem(key()) || '';
+  }
+
+  episode.addEventListener('change', update);
+  part.addEventListener('change', update);
+  update();
+
+  $('save').addEventListener('click', () => {
+   const value = link.value.trim();
+   if (value && !/^https:\/\/open\.spotify\.com\/(track|episode|album)\/[a-zA-Z0-9]+(?:\?.*)?$/.test(value)) {
+    $('saved').textContent = 'Bitte einen gültigen open.spotify.com-Link verwenden.';
+    return;
+   }
+   if (value) localStorage.setItem(key(), value);
+   else localStorage.removeItem(key());
+   $('saved').textContent = 'Gespeichert für Folge ' + episode.value + ', Teil ' + part.value + '.';
+  });
+
+  $('play').addEventListener('click', () => {
+   const choices = mode.value === 'classic' ? [1] : mode.value === 'fixed' ? [3] : [2, 3, 4];
+   const selected = choices[Math.floor(Math.random() * choices.length)];
+   const url = localStorage.getItem('d3-link-' + episode.value + '-' + selected);
+   result.replaceChildren();
+   const message = document.createElement('p');
+   message.textContent = 'Ausgewählt: Teil ' + selected + '.';
+   result.append(message);
+   if (!url) {
+    const missing = document.createElement('p');
+    missing.textContent = 'Für diesen Teil ist noch kein verifizierter Spotify-Link hinterlegt. Bitte im Testbereich ergänzen.';
+    result.append(missing);
+    return;
+   }
+   const anchor = document.createElement('a');
+   anchor.href = url;
+   anchor.target = '_blank';
+   anchor.rel = 'noopener noreferrer';
+   anchor.textContent = 'In Spotify öffnen';
+   result.append(anchor);
+  });
+ })().catch(error => {
+  console.error(error);
+  document.getElementById('result').textContent = 'Die Folgendaten konnten nicht geladen werden. Bitte Seite neu laden oder später erneut versuchen.';
+  document.getElementById('play').disabled = true;
+ });
 </script></body></html>

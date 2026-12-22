@@ -1,23 +1,28 @@
 # Die drei ??? - Hörspielquiz (technischer Pilot)
 
-Statische, mobile Webseite für einen privaten Fan-Spielprototyp mit 12 Folgen. **Keine fertige Spotify-Automatisierung** und **keine verifizierten Spotify-Links** enthalten.
+Statische, mobile Webseite für ein privates Hörspielquiz. Die Seite wird über GitHub Pages bereitgestellt. Es gibt keine Spotify-Automatisierung und keine verifizierten Spotify-Links.
 
-## Veröffentlichung über GitHub Pages
-1. Auf GitHub unter dem Konto `Z4rof` ein öffentliches Repository `drei-fragezeichen-hitster` anlegen.
-2. `index.html` in das Hauptverzeichnis des Repositories hochladen und committen.
-3. Unter Settings > Pages die Quelle `Deploy from a branch`, Branch `main`, Ordner `/ (root)` wählen und speichern.
-4. Nach Veröffentlichung: `https://z4rof.github.io/drei-fragezeichen-hitster/` öffnen.
-5. Kartenlinks später als `https://z4rof.github.io/drei-fragezeichen-hitster/?folge=001` bis `?folge=012` kodieren. **Erst nach Live-Test drucken.**
+## Folgendaten
 
-## Bedienung
-- Auf dem Smartphone Spielmodus auswählen. Die Einstellung wird lokal im Browser gespeichert.
-- Im Testbereich eigene Spotify-Links zu den Teilen 1–5 einer Folge eintragen. Die Links bleiben nur auf diesem Gerät/Browser (localStorage).
-- „Hörprobe auswählen“ wählt je nach Modus Teil 2, 3 oder 4 zufällig, Teil 3 fest oder Teil 1 klassisch. Nur bei hinterlegtem Link erscheint „In Spotify öffnen“.
-- Die tatsächliche Teilanzahl variiert ggf. je Folge. Die Zuordnung ist ein **technisches Testmodell** und muss mit echten Spotify-Einträgen abgeglichen werden.
+Die Folgen stehen getrennt vom Programmcode in `episodes.json`. Jede Folge enthält:
 
-## Einschränkungen
-- Spotify-Links werden noch nicht zentral verwaltet; lokale Eingaben sind auf anderen Geräten nicht verfügbar.
-- Kein automatischer Zufalls-Zeitpunkt innerhalb eines Teils; keine automatische 30-Sekunden-Wiedergabe.
-- Bei Öffnen in Spotify können Titel/Album sichtbar sein. Ein verdeckter Modus benötigt weitere Prüfung.
-- Die Spotify Web API erfordert bei Wiedergabesteuerung Premium, Autorisierung und unterliegt Zugriffs-/Nutzungsbeschränkungen.
-- Für die endgültigen Karten müssen stabile Live-URL und Spotify-Zuordnung getestet sein.
+- `episodeNumber` und `title`
+- `originalReleaseYear` (Jahr oder `null`)
+- `spotifyParts`: Liste von Teilen mit `partNumber` und `url`
+- `actualPartCount` (Zahl oder `null`)
+- `randomEligibleParts`: Liste der Teilnummern, die für Zufallsauswahl geeignet sind
+- `verification`: Prüfstatus für jedes Datenfeld
+
+Fehlende Angaben sind `null` oder leere Listen und haben den Status „Noch nicht geprüft“. Die Titel wurden aus dem vorherigen Prototyp übernommen, sind aber ebenfalls noch nicht extern geprüft. Spotify-Links werden nicht erfunden oder vorausgefüllt.
+
+Um weitere Folgen aufzunehmen, wird in `episodes.json` ein weiteres Objekt mit einer eindeutigen Folgennummer ergänzt. Die Oberfläche erzeugt die Auswahlliste anhand dieser Daten; es gibt keine feste Grenze von zwölf Folgen. Drei Ziffern in den QR-Adressen unterstützen Folgenummern bis 999. Die bestehenden Adressen `?folge=001` bis `?folge=012` bleiben gültig.
+
+## Bedienung und Grenzen
+
+- Der Spielmodus wird lokal im Browser gespeichert.
+- Der Testbereich speichert manuell eingegebene Spotify-Links weiterhin nur im aktuellen Browser (`localStorage`).
+- Die Spielmodi verwenden vorläufig weiterhin das bisherige Testmodell: zufällig Teil 2–4, fest Teil 3, klassisch Teil 1. Diese Auswahl ist nicht aus den ungeprüften Folgendaten abgeleitet und muss angepasst werden, sobald tatsächliche Teilzahlen und geeignete Teile verifiziert sind.
+- Ein Spotify-Link öffnet Spotify; die Seite steuert weder Wiedergabeposition noch Abspielende.
+- Beim Öffnen in Spotify können Titel oder Album sichtbar sein. Ein verdeckter Modus benötigt weitere Prüfung.
+
+Die Webseite benötigt `episodes.json` neben `index.html`. Wenn die Datendatei nicht erreichbar oder ungültig ist, wird eine Fehlermeldung angezeigt. Die Änderungen auf einem Vorschlagsbranch werden nicht auf GitHub Pages veröffentlicht; eine Veröffentlichung erfolgt erst nach dem Übernehmen in den konfigurierten Pages-Branch.
