@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 2,
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "und der Super-Papagei",
+      "originalReleaseYear": null,
+      "trackCount": 40,
+      "tracks": [
+        {"trackNumber": 1, "spotifyUrl": null},
+        {"trackNumber": 2, "spotifyUrl": null},
+        {"trackNumber": 3, "spotifyUrl": null},
+        {"trackNumber": 4, "spotifyUrl": null},
+        {"trackNumber": 5, "spotifyUrl": null},
+        {"trackNumber": 6, "spotifyUrl": null},
+        {"trackNumber": 7, "spotifyUrl": null},
+        {"trackNumber": 8, "spotifyUrl": null},
+        {"trackNumber": 9, "spotifyUrl": null},
+        {"trackNumber": 10, "spotifyUrl": null},
+        {"trackNumber": 11, "spotifyUrl": null},
+        {"trackNumber": 12, "spotifyUrl": null},
+        {"trackNumber": 13, "spotifyUrl": null},
+        {"trackNumber": 14, "spotifyUrl": null},
+        {"trackNumber": 15, "spotifyUrl": null},
+        {"trackNumber": 16, "spotifyUrl": null},
+        {"trackNumber": 17, "spotifyUrl": null},
+        {"trackNumber": 18, "spotifyUrl": null},
+        {"trackNumber": 19, "spotifyUrl": null},
+        {
+          "trackNumber": 20,
+          "spotifyUrl": "https://open.spotify.com/track/0fq7tmUFgOLbptJ645HJYx?si=qdgptDxbTRW1dIMzavp_Ig&utm_source=whatsapp&sci=spotify%3Acard-config%3A0YxP8j83T3VC2ERNT7Pn3p"
+        },
+        {"trackNumber": 21, "spotifyUrl": null},
+        {"trackNumber": 22, "spotifyUrl": null},
+        {"trackNumber": 23, "spotifyUrl": null},
+        {"trackNumber": 24, "spotifyUrl": null},
+        {"trackNumber": 25, "spotifyUrl": null},
+        {"trackNumber": 26, "spotifyUrl": null},
+        {"trackNumber": 27, "spotifyUrl": null},
+        {"trackNumber": 28, "spotifyUrl": null},
+        {"trackNumber": 29, "spotifyUrl": null},
+        {"trackNumber": 30, "spotifyUrl": null},
+        {"trackNumber": 31, "spotifyUrl": null},
+        {"trackNumber": 32, "spotifyUrl": null},
+        {"trackNumber": 33, "spotifyUrl": null},
+        {"trackNumber": 34, "spotifyUrl": null},
+        {"trackNumber": 35, "spotifyUrl": null},
+        {"trackNumber": 36, "spotifyUrl": null},
+        {"trackNumber": 37, "spotifyUrl": null},
+        {"trackNumber": 38, "spotifyUrl": null},
+        {"trackNumber": 39, "spotifyUrl": null},
+        {"trackNumber": 40, "spotifyUrl": null}
+      ],
+      "verification": {
+        "title": "Übernommen aus dem bisherigen Prototyp; noch nicht geprüft",
+        "originalReleaseYear": "Noch nicht geprüft",
+        "trackCount": "40 Tracks laut Nutzerangabe",
+        "tracks": "Nur Track 20 hat einen bereitgestellten Link; die übrigen Links fehlen"
+      }
+    },
+    {
+      "episodeNumber": 2,
+      "title": "und der Phantomsee",
+      "originalReleaseYear": null,
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "Übernommen aus dem bisherigen Prototyp; noch nicht geprüft",
+        "originalReleaseYear": "Noch nicht geprüft",
+        "trackCount": "Noch nicht geprüft",
+        "tracks": "Noch nicht geprüft"
+      }
+    },
+    {
+      "episodeNumber": 3,
+      "title": "und der Karpatenhund",
+      "originalReleaseYear": null,
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "Übernommen aus dem bisherigen Prototyp; noch nicht geprüft",
+        "originalReleaseYear": "Noch nicht geprüft",
+        "trackCount": "Noch nicht geprüft",
+        "tracks": "Noch nicht geprüft"
+      }
+    },
+    {
+      "episodeNumber": 4,
+      "title": "und die schwarze Katze",
+      "originalReleaseYear": null,
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "Übernommen aus dem bisherigen Prototyp; noch nicht geprüft",
+        "originalReleaseYear": "Noch nicht geprüft",
+        "trackCount": "Noch nicht geprüft",
+        "tracks": "Noch nicht geprüft"
+      }
+    },
+    {
+      "episodeNumber": 5,
+      "title": "und der Fluch des Rubins",
+      "originalReleaseYear": null,
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "Übernommen aus dem bisherigen Prototyp; noch nicht geprüft",
+        "originalReleaseYear": "Noch nicht geprüft",
+        "trackCount": "Noch nicht geprüft",
+        "tracks": "Noch nicht geprüft"
+      }
+    },
+    {
+      "episodeNumber": 6,
+      "title": "und der sprechende Totenkopf",
+      "originalReleaseYear": null,
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "Übernommen aus dem bisherigen Prototyp; noch nicht geprüft",
+        "originalReleaseYear": "Noch nicht geprüft",
+        "trackCount": "Noch nicht geprüft",
+        "tracks": "Noch nicht geprüft"
+      }
+    },
+    {
+      "episodeNumber": 7,
+      "title": "und der unheimliche Drache",
+      "originalReleaseYear": null,
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "Übernommen aus dem bisherigen Prototyp; noch nicht geprüft",
+        "originalReleaseYear": "Noch nicht geprüft",
+        "trackCount": "Noch nicht geprüft",
+        "tracks": "Noch nicht geprüft"
+      }
+    },
+    {
+      "episodeNumber": 8,
+      "title": "und der grüne Geist",
+      "originalReleaseYear": null,
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "Übernommen aus dem bisherigen Prototyp; noch nicht geprüft",
+        "originalReleaseYear": "Noch nicht geprüft",
+        "trackCount": "Noch nicht geprüft",
+        "tracks": "Noch nicht geprüft"
+      }
+    },
+    {
+      "episodeNumber": 9,
+      "title": "und die rätselhaften Bilder",
+      "originalReleaseYear": null,
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "Übernommen aus dem bisherigen Prototyp; noch nicht geprüft",
+        "originalReleaseYear": "Noch nicht geprüft",
+        "trackCount": "Noch nicht geprüft",
+        "tracks": "Noch nicht geprüft"
+      }
+    },
+    {
+      "episodeNumber": 10,
+      "title": "und die flüsternde Mumie",
+      "originalReleaseYear": null,
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "Übernommen aus dem bisherigen Prototyp; noch nicht geprüft",
+        "originalReleaseYear": "Noch nicht geprüft",
+        "trackCount": "Noch nicht geprüft",
+        "tracks": "Noch nicht geprüft"
+      }
+    },
+    {
+      "episodeNumber": 11,
+      "title": "und das Gespensterschloss",
+      "originalReleaseYear": null,
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "Übernommen aus dem bisherigen Prototyp; noch nicht geprüft",
+        "originalReleaseYear": "Noch nicht geprüft",
+        "trackCount": "Noch nicht geprüft",
+        "tracks": "Noch nicht geprüft"
+      }
+    },
+    {
+      "episodeNumber": 12,
+      "title": "und der seltsame Wecker",
+      "originalReleaseYear": null,
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "Übernommen aus dem bisherigen Prototyp; noch nicht geprüft",
+        "originalReleaseYear": "Noch nicht geprüft",
+        "trackCount": "Noch nicht geprüft",
+        "tracks": "Noch nicht geprüft"
+      }
+    }
+  ]
+}
