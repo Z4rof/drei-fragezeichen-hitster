@@ -1,10 +1,11 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "episodes": [
     {
       "episodeNumber": 1,
       "title": "und der Super-Papagei",
       "originalReleaseYear": null,
+      "spotifyAlbumUrl": null,
       "trackCount": 40,
       "tracks": [
         {"trackNumber": 1, "spotifyUrl": null},
@@ -54,19 +55,22 @@
       "verification": {
         "title": "Übernommen aus dem bisherigen Prototyp; noch nicht geprüft",
         "originalReleaseYear": "Noch nicht geprüft",
+        "spotifyAlbumUrl": "Noch nicht geprüft",
         "trackCount": "40 Tracks laut Nutzerangabe",
-        "tracks": "Nur Track 20 hat einen bereitgestellten Link; die übrigen Links fehlen"
+        "tracks": "Legacy-Daten: nur der bereitgestellte Link für Track 20; wird von der Album-Auswahl nicht verwendet"
       }
     },
     {
       "episodeNumber": 2,
       "title": "und der Phantomsee",
       "originalReleaseYear": null,
+      "spotifyAlbumUrl": null,
       "trackCount": null,
       "tracks": [],
       "verification": {
         "title": "Übernommen aus dem bisherigen Prototyp; noch nicht geprüft",
         "originalReleaseYear": "Noch nicht geprüft",
+        "spotifyAlbumUrl": "Noch nicht geprüft",
         "trackCount": "Noch nicht geprüft",
         "tracks": "Noch nicht geprüft"
       }
@@ -75,11 +79,13 @@
       "episodeNumber": 3,
       "title": "und der Karpatenhund",
       "originalReleaseYear": null,
+      "spotifyAlbumUrl": null,
       "trackCount": null,
       "tracks": [],
       "verification": {
         "title": "Übernommen aus dem bisherigen Prototyp; noch nicht geprüft",
         "originalReleaseYear": "Noch nicht geprüft",
+        "spotifyAlbumUrl": "Noch nicht geprüft",
         "trackCount": "Noch nicht geprüft",
         "tracks": "Noch nicht geprüft"
       }
@@ -88,11 +94,13 @@
       "episodeNumber": 4,
       "title": "und die schwarze Katze",
       "originalReleaseYear": null,
+      "spotifyAlbumUrl": null,
       "trackCount": null,
       "tracks": [],
       "verification": {
         "title": "Übernommen aus dem bisherigen Prototyp; noch nicht geprüft",
         "originalReleaseYear": "Noch nicht geprüft",
+        "spotifyAlbumUrl": "Noch nicht geprüft",
         "trackCount": "Noch nicht geprüft",
         "tracks": "Noch nicht geprüft"
       }
@@ -101,11 +109,13 @@
       "episodeNumber": 5,
       "title": "und der Fluch des Rubins",
       "originalReleaseYear": null,
+      "spotifyAlbumUrl": null,
       "trackCount": null,
       "tracks": [],
       "verification": {
         "title": "Übernommen aus dem bisherigen Prototyp; noch nicht geprüft",
         "originalReleaseYear": "Noch nicht geprüft",
+        "spotifyAlbumUrl": "Noch nicht geprüft",
         "trackCount": "Noch nicht geprüft",
         "tracks": "Noch nicht geprüft"
       }
@@ -114,11 +124,13 @@
       "episodeNumber": 6,
       "title": "und der sprechende Totenkopf",
       "originalReleaseYear": null,
+      "spotifyAlbumUrl": null,
       "trackCount": null,
       "tracks": [],
       "verification": {
         "title": "Übernommen aus dem bisherigen Prototyp; noch nicht geprüft",
         "originalReleaseYear": "Noch nicht geprüft",
+        "spotifyAlbumUrl": "Noch nicht geprüft",
         "trackCount": "Noch nicht geprüft",
         "tracks": "Noch nicht geprüft"
       }
@@ -127,11 +139,13 @@
       "episodeNumber": 7,
       "title": "und der unheimliche Drache",
       "originalReleaseYear": null,
+      "spotifyAlbumUrl": null,
       "trackCount": null,
       "tracks": [],
       "verification": {
         "title": "Übernommen aus dem bisherigen Prototyp; noch nicht geprüft",
         "originalReleaseYear": "Noch nicht geprüft",
+        "spotifyAlbumUrl": "Noch nicht geprüft",
         "trackCount": "Noch nicht geprüft",
         "tracks": "Noch nicht geprüft"
       }
@@ -140,11 +154,13 @@
       "episodeNumber": 8,
       "title": "und der grüne Geist",
       "originalReleaseYear": null,
+      "spotifyAlbumUrl": null,
       "trackCount": null,
       "tracks": [],
       "verification": {
         "title": "Übernommen aus dem bisherigen Prototyp; noch nicht geprüft",
         "originalReleaseYear": "Noch nicht geprüft",
+        "spotifyAlbumUrl": "Noch nicht geprüft",
         "trackCount": "Noch nicht geprüft",
         "tracks": "Noch nicht geprüft"
       }
@@ -153,11 +169,13 @@
       "episodeNumber": 9,
       "title": "und die rätselhaften Bilder",
       "originalReleaseYear": null,
+      "spotifyAlbumUrl": null,
       "trackCount": null,
       "tracks": [],
       "verification": {
         "title": "Übernommen aus dem bisherigen Prototyp; noch nicht geprüft",
         "originalReleaseYear": "Noch nicht geprüft",
+        "spotifyAlbumUrl": "Noch nicht geprüft",
         "trackCount": "Noch nicht geprüft",
         "tracks": "Noch nicht geprüft"
       }
@@ -166,11 +184,13 @@
       "episodeNumber": 10,
       "title": "und die flüsternde Mumie",
       "originalReleaseYear": null,
+      "spotifyAlbumUrl": null,
       "trackCount": null,
       "tracks": [],
       "verification": {
         "title": "Übernommen aus dem bisherigen Prototyp; noch nicht geprüft",
         "originalReleaseYear": "Noch nicht geprüft",
+        "spotifyAlbumUrl": "Noch nicht geprüft",
         "trackCount": "Noch nicht geprüft",
         "tracks": "Noch nicht geprüft"
       }
@@ -179,11 +199,13 @@
       "episodeNumber": 11,
       "title": "und das Gespensterschloss",
       "originalReleaseYear": null,
+      "spotifyAlbumUrl": null,
       "trackCount": null,
       "tracks": [],
       "verification": {
         "title": "Übernommen aus dem bisherigen Prototyp; noch nicht geprüft",
         "originalReleaseYear": "Noch nicht geprüft",
+        "spotifyAlbumUrl": "Noch nicht geprüft",
         "trackCount": "Noch nicht geprüft",
         "tracks": "Noch nicht geprüft"
       }
@@ -192,11 +214,13 @@
       "episodeNumber": 12,
       "title": "und der seltsame Wecker",
       "originalReleaseYear": null,
+      "spotifyAlbumUrl": null,
       "trackCount": null,
       "tracks": [],
       "verification": {
         "title": "Übernommen aus dem bisherigen Prototyp; noch nicht geprüft",
         "originalReleaseYear": "Noch nicht geprüft",
+        "spotifyAlbumUrl": "Noch nicht geprüft",
         "trackCount": "Noch nicht geprüft",
         "tracks": "Noch nicht geprüft"
       }

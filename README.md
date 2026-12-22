@@ -1,28 +1,35 @@
-# Die drei ??? - Hörspielquiz (technischer Pilot)
+# Die drei ??? - Hörspielquiz
 
-Statische, mobile Webseite für ein privates Hörspielquiz. Die Seite wird über GitHub Pages bereitgestellt. Es gibt keine Spotify-Automatisierung und keine verifizierten Spotify-Links.
+Eine statische, mobiloptimierte Spielseite für ein privates Hörspielquiz. Sie läuft auf GitHub Pages und benötigt keine Spotify Web API, OAuth-Anmeldung, Developer-Zugangsdaten, Audio-Downloads oder automatische Wiedergabesteuerung.
 
 ## Folgendaten
 
-Die Folgen stehen getrennt vom Programmcode in `episodes.json`. Jede Folge enthält:
+Die Daten liegen getrennt vom JavaScript in `episodes.json`. Pro Folge werden Folgennummer, Titel, ursprüngliches Erscheinungsjahr, Spotify-Albumlink und Trackanzahl geführt. Nicht geprüfte Werte stehen als `null`; ihr Prüfstatus ist unter `verification` ausdrücklich angegeben. Spotify-Albumlinks werden nicht erfunden.
 
-- `episodeNumber` und `title`
-- `originalReleaseYear` (Jahr oder `null`)
-- `trackCount` (Zahl oder `null`)
-- `tracks`: Liste mit `trackNumber` und `spotifyUrl` (Link oder `null`)
-- `verification`: Prüfstatus für jedes Datenfeld
+Folge 1 hat laut Nutzerangabe 40 Tracks. Ein zuvor bereitgestellter Link für Track 20 bleibt als ältere Zusatzinformation in der Datei erhalten, wird von der neuen Album-Auswahl aber nicht verwendet. Ein Spotify-Albumlink ist noch nicht geprüft. Für die übrigen Folgen sind Titel aus dem bisherigen Prototyp übernommen, aber noch nicht extern geprüft; Trackanzahl, Albumlink und Erscheinungsjahr sind ebenfalls noch offen.
 
-Fehlende Angaben sind `null` oder leere Listen und haben den Status „Noch nicht geprüft“. Die Titel wurden aus dem vorherigen Prototyp übernommen, sind aber ebenfalls noch nicht extern geprüft. Folge 1 hat laut Nutzerangabe 40 Tracks; bisher ist nur der bereitgestellte Link für Track 20 eingetragen. Es wurden keine weiteren Spotify-Links ergänzt oder erfunden.
+## Spielablauf und Modi
 
-Um weitere Folgen aufzunehmen, wird in `episodes.json` ein weiteres Objekt mit einer eindeutigen Folgennummer ergänzt. Die Oberfläche erzeugt die Auswahlliste anhand dieser Daten; es gibt keine feste Grenze von zwölf Folgen. Drei Ziffern in den QR-Adressen unterstützen Folgenummern bis 999. Die bestehenden Adressen `?folge=001` bis `?folge=012` bleiben gültig.
+- Die Karten-URL `?folge=001` wählt Folge 1. Die bisherigen QR-Code-Adressen bleiben unverändert.
+- Zufallsmodus: wählt eine Tracknummer von 2 bis `N−1`; Track 1 und Track N sind ausgeschlossen. Bei weniger als drei Tracks ist keine Auswahl möglich.
+- Fester Modus: wählt bei gerader Trackzahl den unteren mittleren Track (`ceil(N / 2)`).
+- Klassischer Modus: wählt Track 1.
+- Modusänderungen werden lokal im Browser gespeichert.
+- Die Seite zeigt Folge und ausgewählte Tracknummer, aber weder Folgentitel noch Erscheinungsjahr. Ein Button öffnet das zugeordnete Album in Spotify. Spotify startet dabei nicht automatisch bei der ausgewählten Tracknummer.
+- Fehlt die Trackanzahl oder der Albumlink, beziehungsweise ist der Albumlink ungültig, erscheint eine verständliche Meldung. Die Tracknummer wird nicht mit einer erfundenen Albumadresse kombiniert.
 
-## Bedienung und Grenzen
+Die Anzahl der Tracks ist pro Folge unterschiedlich und wird durch `trackCount` festgelegt. Die Webseite enthält keine feste Obergrenze von zwölf Folgen; für weitere QR-Karten können neue Folgenobjekte ergänzt werden.
 
-- Der Spielmodus wird lokal im Browser gespeichert.
-- Im Zufallsmodus kommen nur verlinkte Tracks mit einer Tracknummer größer als 1 und kleiner als `trackCount` infrage. Fehlt für die Folge ein geeigneter Link, erscheint eine verständliche Meldung.
-- Der feste Modus wählt den mittleren Track (bei gerader Anzahl den unteren der beiden mittleren), der klassische Modus Track 1. Ist die Trackanzahl noch unbekannt, bleiben die bisherigen lokalen Test-Links für den festen und klassischen Modus nutzbar.
-- Lokal gespeicherte Test-Links können im Zufallsmodus nur verwendet werden, wenn eine Trackanzahl bekannt ist und sie nachweislich zwischen Track 1 und dem letzten Track liegen.
-- Folgentitel und Erscheinungsjahr werden vor dem Öffnen nicht angezeigt. Spotify kann den Track-Titel nach dem Öffnen selbst anzeigen.
-- Die Seite öffnet den gewählten Spotify-Link, steuert aber weder Wiedergabeposition noch Abspielende.
+## Lokal testen
 
-Die Webseite benötigt `episodes.json` neben `index.html`. Wenn die Datendatei nicht erreichbar oder ungültig ist, wird eine Fehlermeldung angezeigt. Die Änderungen auf einem Vorschlagsbranch werden nicht auf GitHub Pages veröffentlicht; eine Veröffentlichung erfolgt erst nach dem Übernehmen in den konfigurierten Pages-Branch.
+Da die Seite `episodes.json` mit `fetch` lädt, sollte sie über einen Webserver und nicht direkt als `file://` geöffnet werden. Beispielsweise:
+
+```sh
+python3 -m http.server 8000
+```
+
+Danach `http://localhost:8000/?folge=001` im Browser aufrufen.
+
+## Smartphone-Kompatibilität
+
+Das Layout verwendet responsive Breiten, große Auswahlfelder und Schaltflächen sowie gut sichtbare Tastaturfokusse. Es ist für Android-Browser und spätere Tests auf iPhone/Safari ausgelegt. Das Öffnen eines Albumlinks über HTTPS nutzt den normalen Browser-/Spotify-App-Linkmechanismus; App-Übergabe und tatsächliche Bedienung sollten auf den jeweiligen Geräten praktisch getestet werden. Spotify entscheidet, ob die App oder der Web-Player geöffnet wird.
