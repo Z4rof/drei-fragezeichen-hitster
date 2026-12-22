@@ -4,7 +4,7 @@
  <meta charset="utf-8">
  <meta name="viewport" content="width=device-width, initial-scale=1">
  <meta name="theme-color" content="#f5f5f5">
- <title>Die drei ??? - Hörspielquiz Pilot</title>
+ <title>Die drei ??? - Hörspielquiz</title>
  <style>
   :root {
    font-family: system-ui, Arial, sans-serif;
@@ -55,10 +55,6 @@
    border-radius: 8px;
    min-height: 1.5em;
   }
-  .warning {
-   border-left: 4px solid #222;
-   padding-left: 12px;
-  }
   #scannerPanel {
    margin-top: 14px;
    padding: 14px;
@@ -78,9 +74,9 @@
  </style>
 </head>
 <body>
- <main>
+ <main id="app" hidden>
   <h1>Die drei ??? · Hörspielquiz</h1>
-  <p class="muted">Wähle einen Spielmodus. Folgentitel und Erscheinungsjahr werden während der Runde nicht angezeigt.</p>
+  <p class="muted">Scanne eine Karte, um das zugehörige Spotify-Album zu öffnen.</p>
 
   <button id="openScanner" type="button">Karte scannen</button>
   <section id="scannerPanel" aria-label="Karten-QR-Code scannen" hidden>
@@ -89,22 +85,12 @@
    <button id="closeScanner" type="button">Scanner schließen</button>
   </section>
 
-  <label for="mode">Spielmodus</label>
-  <select id="mode">
-   <option value="random">Zufälliger Track (ohne Anfang und Ende)</option>
-   <option value="fixed">Fester mittlerer Track</option>
-   <option value="classic">Klassisch ab Track 1</option>
-  </select>
-
-  <label for="episode">Karte / Folgennummer</label>
+  <label for="episode">Folgennummer manuell auswählen</label>
   <select id="episode"></select>
+  <button id="openSelectedEpisode" type="button">Album öffnen</button>
 
-  <div id="result" aria-live="polite">Lade Folgendaten …</div>
-  <a id="openSpotify" class="button" href="#" target="_blank" rel="noopener noreferrer" hidden>
-   Album in Spotify öffnen
-  </a>
-
-  <p class="warning"><strong>Hinweis:</strong> Die Tracknummer wird bestimmt. Spotify öffnet das Album, nicht automatisch den ausgewählten Track. Es gibt keine Spotify-Katalogabfrage und keine automatische Wiedergabesteuerung.</p>
+  <div id="result" role="status" aria-live="polite"></div>
+  <a id="manualFallback" class="button" href="#" hidden>Album in Spotify öffnen</a>
   <small>Privates Fan-Spiel · keine Verbindung zu Spotify oder den Rechteinhabern.</small>
  </main>
  <script src="./vendor/html5-qrcode.min.js"></script>
@@ -112,62 +98,25 @@
   (async () => {
    'use strict';
    const byId = id => document.getElementById(id);
+   const app = byId('app');
    const episodeSelect = byId('episode');
-   const modeSelect = byId('mode');
    const result = byId('result');
-   const openSpotify = byId('openSpotify');
+   const manualFallback = byId('manualFallback');
    const openScannerButton = byId('openScanner');
    const scannerPanel = byId('scannerPanel');
    const scannerStatus = byId('scannerStatus');
    let activeScanner = null;
-
-   const response = await fetch('./episodes.json');
-   if (!response.ok) {
-    throw new Error(`Folgendaten konnten nicht geladen werden (${response.status}).`);
-   }
-   const data = await response.json();
-   if (!Array.isArray(data.episodes) || data.episodes.length === 0) {
-    throw new Error('Die Folgendatei hat ein ungültiges Format.');
-   }
-
-   const episodeNumbers = new Set();
-   for (const item of data.episodes) {
-    if (!Number.isInteger(item.episodeNumber) || item.episodeNumber < 1 ||
-        item.episodeNumber > 999 || episodeNumbers.has(item.episodeNumber) ||
-        (item.title !== null && typeof item.title !== 'string') ||
-        (item.originalReleaseYear !== null &&
-         (!Number.isInteger(item.originalReleaseYear) || item.originalReleaseYear < 1900)) ||
-        (item.trackCount !== null &&
-         (!Number.isInteger(item.trackCount) || item.trackCount < 1)) ||
-        (item.spotifyAlbumUrl !== null && typeof item.spotifyAlbumUrl !== 'string')) {
-     throw new Error('Die Folgendatei enthält ungültige oder doppelte Folgenangaben.');
-    }
-
-    episodeNumbers.add(item.episodeNumber);
-   }
-   for (let episodeNumber = 1; episodeNumber <= 150; episodeNumber += 1) {
-    const number = String(episodeNumber).padStart(3, '0');
-    const option = document.createElement('option');
-    option.value = number;
-    option.textContent = 'Folge ' + number;
-    episodeSelect.append(option);
-   }
-
-   const initialEpisode = getEpisodeNumberFromQr(location.href);
-   if (initialEpisode !== null) {
-    episodeSelect.value = String(initialEpisode).padStart(3, '0');
-   }
-
-   modeSelect.value = localStorage.getItem('d3-mode') || 'random';
-   if (!['random', 'fixed', 'classic'].includes(modeSelect.value)) {
-    modeSelect.value = 'random';
-   }
+   let redirectTimer = null;
+   let data;
 
    function isValidAlbumUrl(value) {
     try {
      const url = new URL(value);
      return url.protocol === 'https:' &&
       url.hostname === 'open.spotify.com' &&
+      !url.username &&
+      !url.password &&
+      url.port === '' &&
       /^\/(?:intl-[a-z]{2}\/)?album\/[A-Za-z0-9]+\/?$/.test(url.pathname);
     } catch {
      return false;
@@ -200,79 +149,89 @@
     return Number(episodeValues[0]);
    }
 
-   function selectTrackNumber(currentEpisode) {
-    const count = currentEpisode.trackCount;
-    if (modeSelect.value === 'classic') return 1;
-    if (!Number.isInteger(count) || count < 1) return null;
-    if (modeSelect.value === 'fixed') return Math.ceil(count / 2);
-    if (count < 3) return null;
-    return Math.floor(Math.random() * (count - 2)) + 2;
+   function findEpisode(episodeNumber) {
+    return data.episodes.find(item => item.episodeNumber === episodeNumber) || null;
    }
 
-   function renderSelection() {
-    const currentEpisode = data.episodes.find(
-     item => item.episodeNumber === Number(episodeSelect.value)
-    );
-    const trackNumber = currentEpisode ? selectTrackNumber(currentEpisode) : null;
-    result.replaceChildren();
-    openSpotify.hidden = true;
-    openSpotify.removeAttribute('href');
+   function showApp(message) {
+    app.hidden = false;
+    result.textContent = message;
+    manualFallback.hidden = true;
+    manualFallback.removeAttribute('href');
+   }
 
+   function redirectToEpisode(episodeNumber) {
+    const currentEpisode = findEpisode(episodeNumber);
     if (!currentEpisode) {
-     result.textContent = 'Folge ' + episodeSelect.value +
-      ' ist noch nicht in episodes.json eingerichtet.';
-     return;
+     showApp('Folge ' + String(episodeNumber).padStart(3, '0') +
+      ' ist noch nicht in episodes.json eingerichtet.');
+     return false;
+    }
+    if (typeof currentEpisode.spotifyAlbumUrl !== 'string' ||
+        !isValidAlbumUrl(currentEpisode.spotifyAlbumUrl)) {
+     showApp('Für Folge ' + String(episodeNumber).padStart(3, '0') +
+      ' ist kein gültiger Spotify-Albumlink hinterlegt. Bitte prüfe episodes.json.');
+     return false;
     }
 
-    if (trackNumber === null) {
-     if (modeSelect.value === 'random' && currentEpisode.trackCount !== null &&
-         currentEpisode.trackCount < 3) {
-      result.textContent = 'Für Folge ' + episodeSelect.value +
-       ' werden mindestens drei Tracks benötigt, damit Anfang und Ende ausgeschlossen werden können.';
-     } else {
-      result.textContent = 'Die Trackanzahl für Folge ' + episodeSelect.value +
-       ' ist noch nicht geprüft. Für diesen Spielmodus kann keine Tracknummer bestimmt werden.';
-     }
-     return;
-    }
-
-    const selection = document.createElement('p');
-    selection.textContent = 'Ausgewählte Tracknummer: ' + trackNumber + '.';
-    result.append(selection);
-
-    if (currentEpisode.spotifyAlbumUrl === null ||
-        currentEpisode.spotifyAlbumUrl.trim() === '') {
-     const missing = document.createElement('p');
-     missing.textContent = 'Für Folge ' + episodeSelect.value +
-      ' ist noch kein Spotify-Albumlink hinterlegt.';
-     result.append(missing);
-     return;
-    }
-
-    if (!isValidAlbumUrl(currentEpisode.spotifyAlbumUrl)) {
-     const invalid = document.createElement('p');
-     invalid.textContent = 'Der gespeicherte Spotify-Albumlink für Folge ' +
-      episodeSelect.value + ' ist ungültig. Bitte prüfe episodes.json.';
-     result.append(invalid);
-     return;
-    }
-
-    openSpotify.href = currentEpisode.spotifyAlbumUrl;
-    openSpotify.hidden = false;
+    if (redirectTimer !== null) window.clearTimeout(redirectTimer);
+    app.hidden = true;
+    window.location.assign(currentEpisode.spotifyAlbumUrl);
+    redirectTimer = window.setTimeout(() => {
+     app.hidden = false;
+     result.textContent = 'Die automatische Weiterleitung wurde nicht abgeschlossen. Öffne das Album über den Button:';
+     manualFallback.href = currentEpisode.spotifyAlbumUrl;
+     manualFallback.hidden = false;
+    }, 1500);
+    return true;
    }
 
-   episodeSelect.addEventListener('change', renderSelection);
-   modeSelect.addEventListener('change', () => {
-    localStorage.setItem('d3-mode', modeSelect.value);
-    renderSelection();
-   });
+   const response = await fetch('./episodes.json');
+   if (!response.ok) {
+    throw new Error(`Folgendaten konnten nicht geladen werden (${response.status}).`);
+   }
+   data = await response.json();
+   if (!Array.isArray(data.episodes) || data.episodes.length === 0) {
+    throw new Error('Die Folgendatei hat ein ungültiges Format.');
+   }
 
-   async function stopActiveScanner(closePanel) {
+   const episodeNumbers = new Set();
+   for (const item of data.episodes) {
+    if (!Number.isInteger(item.episodeNumber) || item.episodeNumber < 1 ||
+        item.episodeNumber > 999 || episodeNumbers.has(item.episodeNumber) ||
+        (item.spotifyAlbumUrl !== null && typeof item.spotifyAlbumUrl !== 'string')) {
+     throw new Error('Die Folgendatei enthält ungültige oder doppelte Folgenangaben.');
+    }
+    episodeNumbers.add(item.episodeNumber);
+   }
+
+   for (const item of data.episodes) {
+    const option = document.createElement('option');
+    option.value = String(item.episodeNumber).padStart(3, '0');
+    option.textContent = 'Folge ' + option.value;
+    episodeSelect.append(option);
+   }
+
+   const hasQuery = location.search.length > 0;
+   if (hasQuery) {
+    const episodeNumber = getEpisodeNumberFromQr(location.href);
+    if (episodeNumber === null) {
+     showApp('Diese Kartenadresse ist ungültig. Erwartet wird eine Adresse mit ?folge=001 bis ?folge=150.');
+    } else {
+     episodeSelect.value = String(episodeNumber).padStart(3, '0');
+     if (!redirectToEpisode(episodeNumber)) app.hidden = false;
+    }
+   } else {
+    app.hidden = false;
+    result.textContent = 'Scanne eine Karte oder wähle eine Folge manuell aus.';
+   }
+
+   function stopActiveScanner(closePanel) {
     const session = activeScanner;
     if (!session) {
      if (closePanel) scannerPanel.hidden = true;
      openScannerButton.disabled = false;
-     return;
+     return Promise.resolve();
     }
 
     if (!session.stopping) {
@@ -302,9 +261,10 @@
      })();
     }
 
-    await session.stopping;
-    openScannerButton.disabled = false;
-    if (closePanel) scannerPanel.hidden = true;
+    return session.stopping.then(() => {
+     openScannerButton.disabled = false;
+     if (closePanel) scannerPanel.hidden = true;
+    });
    }
 
    function startScanner() {
@@ -360,12 +320,8 @@
       }
 
       session.accepted = true;
-      scannerStatus.textContent =
-       'Folge ' + String(episodeNumber).padStart(3, '0') + ' erkannt. Kamera wird geschlossen …';
-      stopActiveScanner(true).then(() => {
-       episodeSelect.value = String(episodeNumber).padStart(3, '0');
-       episodeSelect.dispatchEvent(new Event('change'));
-      });
+      scannerStatus.textContent = 'Karte erkannt. Kamera wird geschlossen …';
+      stopActiveScanner(true).then(() => redirectToEpisode(episodeNumber));
      },
      () => {}
     );
@@ -378,28 +334,35 @@
      }
     }).catch(error => {
      if (activeScanner !== session) return;
-     const message = error && error.name === 'NotAllowedError'
+     scannerStatus.textContent = error && error.name === 'NotAllowedError'
       ? 'Kamerazugriff wurde nicht erlaubt. Erlaube den Zugriff im Browser und versuche es erneut.'
       : 'Kamera konnte nicht gestartet werden. Prüfe die Berechtigung und ob die Seite über HTTPS geöffnet ist.';
-     scannerStatus.textContent = message;
      stopActiveScanner(false);
     });
    }
 
    openScannerButton.addEventListener('click', startScanner);
    byId('closeScanner').addEventListener('click', () => stopActiveScanner(true));
-   window.addEventListener('pagehide', () => stopActiveScanner(true));
+   byId('openSelectedEpisode').addEventListener('click', () => {
+    const episodeNumber = Number(episodeSelect.value);
+    if (Number.isInteger(episodeNumber)) redirectToEpisode(episodeNumber);
+   });
+   window.addEventListener('pagehide', () => {
+    if (redirectTimer !== null) window.clearTimeout(redirectTimer);
+    stopActiveScanner(true);
+   });
    document.addEventListener('visibilitychange', () => {
     if (document.hidden && activeScanner) stopActiveScanner(true);
    });
-
-   renderSelection();
   })().catch(error => {
    console.error(error);
+   const app = document.getElementById('app');
+   app.hidden = false;
    document.getElementById('result').textContent =
     'Die Folgendaten konnten nicht geladen werden. Bitte Seite neu laden oder episodes.json prüfen.';
-   document.getElementById('mode').disabled = true;
+   document.getElementById('openScanner').disabled = true;
    document.getElementById('episode').disabled = true;
+   document.getElementById('openSelectedEpisode').disabled = true;
   });
  </script>
 </body>
