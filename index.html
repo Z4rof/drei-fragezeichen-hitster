@@ -143,7 +143,7 @@
         (url.protocol !== 'https:' && !['localhost', '127.0.0.1'].includes(url.hostname)) ||
         url.username || url.password || url.hash ||
         parameterCount !== 1 || episodeValues.length !== 1 ||
-        !/^00[1-9]$|^0[1-9]\d$|^1[0-4]\d$|^150$/.test(episodeValues[0])) {
+        !/^(?:00[1-9]|0[1-9]\d|1\d\d|200)$/.test(episodeValues[0])) {
      return null;
     }
     return Number(episodeValues[0]);
@@ -216,7 +216,7 @@
    if (hasQuery) {
     const episodeNumber = getEpisodeNumberFromQr(location.href);
     if (episodeNumber === null) {
-     showApp('Diese Kartenadresse ist ungültig. Erwartet wird eine Adresse mit ?folge=001 bis ?folge=150.');
+     showApp('Diese Kartenadresse ist ungültig. Erwartet wird eine Adresse mit ?folge=001 bis ?folge=200.');
     } else {
      episodeSelect.value = String(episodeNumber).padStart(3, '0');
      if (!redirectToEpisode(episodeNumber)) app.hidden = false;
@@ -315,7 +315,7 @@
       const episodeNumber = getEpisodeNumberFromQr(decodedText);
       if (episodeNumber === null) {
        scannerStatus.textContent =
-        'Das ist kein gültiger Folgen-QR-Code (erwartet wird ?folge=001 bis ?folge=150). Kamera bleibt aktiv.';
+        'Das ist kein gültiger Folgen-QR-Code (erwartet wird ?folge=001 bis ?folge=200). Kamera bleibt aktiv.';
        return;
       }
 

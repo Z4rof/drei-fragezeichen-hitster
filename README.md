@@ -10,7 +10,7 @@ Folge 1 hat laut Nutzerangabe 40 Tracks. Ein zuvor bereitgestellter Link für Tr
 
 ## Spielablauf
 
-- Die bestehenden Kartenadressen `?folge=001` bis `?folge=150` bleiben erhalten.
+- Kartenadressen `?folge=001` bis `?folge=200` werden unterstützt; bestehende Adressen bleiben unverändert.
 - Beim Öffnen einer gültigen Folgenadresse lädt die Seite `episodes.json` und leitet direkt zum zugeordneten Spotify-Album weiter.
 - Die Seite zeigt dabei keine Zwischenansicht mit Folgentitel oder Erscheinungsjahr. Falls der Browser die automatische Weiterleitung nicht abschließt, erscheint nach kurzer Zeit ein Button „Album in Spotify öffnen“ als manueller Rückfall.
 - Der integrierte QR-Scanner bleibt verfügbar. Nach einem gültigen Scan wird die Kamera gestoppt und das zugehörige Album geöffnet.
@@ -31,7 +31,7 @@ Danach `http://localhost:8000/?folge=001` im Browser aufrufen.
 
 ## QR-Karten mit der Webseite scannen
 
-Auf „Karte scannen“ tippen, dann die Kameraberechtigung erteilen und den QR-Code vor die Rückkamera halten. Die Kamera wird erst durch diesen Button gestartet. Zulässig sind die bestehenden Seitenadressen mit `?folge=001` bis `?folge=150`. Nach einem gültigen Scan stoppt der Scanner, gibt die Kamera frei und leitet zum Album weiter; ein ungültiger QR-Code wird gemeldet, während der Scanner weiterläuft. „Scanner schließen“, ein erfolgreicher Scan, das Verlassen der Seite oder das Wechseln in einen Hintergrund-Tab stoppt die Kamera.
+Auf „Karte scannen“ tippen, dann die Kameraberechtigung erteilen und den QR-Code vor die Rückkamera halten. Die Kamera wird erst durch diesen Button gestartet. Zulässig sind die Seitenadressen mit `?folge=001` bis `?folge=200`. Nach einem gültigen Scan stoppt der Scanner, gibt die Kamera frei und leitet zum Album weiter; ein ungültiger QR-Code wird gemeldet, während der Scanner weiterläuft. „Scanner schließen“, ein erfolgreicher Scan, das Verlassen der Seite oder das Wechseln in einen Hintergrund-Tab stoppt die Kamera.
 
 Der Scanner verwendet die lokal mit GitHub Pages ausgelieferte Bibliothek [html5-qrcode 2.3.9](https://github.com/mebjas/html5-qrcode/tree/v2.3.9), lizenziert unter Apache-2.0. Es wird kein CDN und kein zusätzlicher Server benötigt. Die Bibliothek dokumentiert Safari auf iOS ab Version 15.1 sowie Android-Browserunterstützung. Kamera-Zugriff erfordert HTTPS (GitHub Pages erfüllt dies); Browser fragen beim ersten Start um Erlaubnis. Die normale Smartphone-Kamera bleibt unverändert nutzbar und kann die QR-Adresse direkt öffnen.
 
