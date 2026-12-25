@@ -7,57 +7,13 @@
       "originalReleaseYear": null,
       "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/4N9tvSjWfZXx3eHKblYEWQ?si=lG5hTOsEQA68tGN2sNprHQ",
       "trackCount": 40,
-      "tracks": [
-        {"trackNumber": 1, "spotifyUrl": null},
-        {"trackNumber": 2, "spotifyUrl": null},
-        {"trackNumber": 3, "spotifyUrl": null},
-        {"trackNumber": 4, "spotifyUrl": null},
-        {"trackNumber": 5, "spotifyUrl": null},
-        {"trackNumber": 6, "spotifyUrl": null},
-        {"trackNumber": 7, "spotifyUrl": null},
-        {"trackNumber": 8, "spotifyUrl": null},
-        {"trackNumber": 9, "spotifyUrl": null},
-        {"trackNumber": 10, "spotifyUrl": null},
-        {"trackNumber": 11, "spotifyUrl": null},
-        {"trackNumber": 12, "spotifyUrl": null},
-        {"trackNumber": 13, "spotifyUrl": null},
-        {"trackNumber": 14, "spotifyUrl": null},
-        {"trackNumber": 15, "spotifyUrl": null},
-        {"trackNumber": 16, "spotifyUrl": null},
-        {"trackNumber": 17, "spotifyUrl": null},
-        {"trackNumber": 18, "spotifyUrl": null},
-        {"trackNumber": 19, "spotifyUrl": null},
-        {
-          "trackNumber": 20,
-          "spotifyUrl": "https://open.spotify.com/track/0fq7tmUFgOLbptJ645HJYx?si=qdgptDxbTRW1dIMzavp_Ig&utm_source=whatsapp&sci=spotify%3Acard-config%3A0YxP8j83T3VC2ERNT7Pn3p"
-        },
-        {"trackNumber": 21, "spotifyUrl": null},
-        {"trackNumber": 22, "spotifyUrl": null},
-        {"trackNumber": 23, "spotifyUrl": null},
-        {"trackNumber": 24, "spotifyUrl": null},
-        {"trackNumber": 25, "spotifyUrl": null},
-        {"trackNumber": 26, "spotifyUrl": null},
-        {"trackNumber": 27, "spotifyUrl": null},
-        {"trackNumber": 28, "spotifyUrl": null},
-        {"trackNumber": 29, "spotifyUrl": null},
-        {"trackNumber": 30, "spotifyUrl": null},
-        {"trackNumber": 31, "spotifyUrl": null},
-        {"trackNumber": 32, "spotifyUrl": null},
-        {"trackNumber": 33, "spotifyUrl": null},
-        {"trackNumber": 34, "spotifyUrl": null},
-        {"trackNumber": 35, "spotifyUrl": null},
-        {"trackNumber": 36, "spotifyUrl": null},
-        {"trackNumber": 37, "spotifyUrl": null},
-        {"trackNumber": 38, "spotifyUrl": null},
-        {"trackNumber": 39, "spotifyUrl": null},
-        {"trackNumber": 40, "spotifyUrl": null}
-      ],
+      "tracks": [],
       "verification": {
         "title": "Übernommen aus dem bisherigen Prototyp; noch nicht geprüft",
         "originalReleaseYear": "Noch nicht geprüft",
         "spotifyAlbumUrl": "Vom Nutzer bestätigt",
         "trackCount": "Vom Nutzer bestätigt: 40 Tracks",
-        "tracks": "Legacy-Daten: nur der bereitgestellte Link für Track 20; wird von der Album-Auswahl nicht verwendet"
+        "tracks": "Noch nicht geprüft"
       }
     },
     {
@@ -224,6 +180,2831 @@
         "trackCount": "Durch öffentliche Spotify-Seite bestätigt: 40 Tracks",
         "tracks": "Noch nicht geprüft"
       }
+    },
+    {
+      "episodeNumber": 13,
+      "title": "und der lachende Schatten",
+      "originalReleaseYear": 1980,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/2AZ7zFBophWEIuBPjAG60I",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 14,
+      "title": "und das Bergmonster",
+      "originalReleaseYear": 1980,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/3O5STjjugoL5cNKfeRuBiU",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 15,
+      "title": "und der rasende Löwe",
+      "originalReleaseYear": 1980,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/2dQYcaTRh5qEYk2oH7WoBC",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 16,
+      "title": "und der Zauberspiegel",
+      "originalReleaseYear": 1980,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/16dOhg07DVqoSxlS7ToLM5",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 17,
+      "title": "und die gefährliche Erbschaft",
+      "originalReleaseYear": 1980,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/0CMsNalUakIcv6znyVLALr",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 18,
+      "title": "und die Geisterinsel",
+      "originalReleaseYear": 1980,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/1yqICFWBL4l7fJkrFWvfWL",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 19,
+      "title": "und der Teufelsberg",
+      "originalReleaseYear": 1980,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/3JqJ2zIt3UzKug7onmbmAo",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 20,
+      "title": "und die flammende Spur",
+      "originalReleaseYear": 1980,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/5ilbdbGu5eQRUIsbslyiLe",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 21,
+      "title": "und der tanzende Teufel",
+      "originalReleaseYear": 1980,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/2koZEkq7vQnHjMP73gVXCo",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 22,
+      "title": "und der verschwundene Schatz",
+      "originalReleaseYear": 1981,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/7i50aK2wKvszWNnay4DtxP",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 23,
+      "title": "und das Aztekenschwert",
+      "originalReleaseYear": 1981,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/67qFOAxbhNRHEIeOjQ9Zkp",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 24,
+      "title": "und die silberne Spinne",
+      "originalReleaseYear": 1981,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/211IEWHi59nUsHx8li8G9r",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 25,
+      "title": "und die singende Schlange",
+      "originalReleaseYear": 1981,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/6RXr8BmKNSK9Zk11k0I7Dl",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 26,
+      "title": "und die Silbermine",
+      "originalReleaseYear": 1981,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/2NSreywe8UbWo7BJVY3Spk",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 27,
+      "title": "und der magische Kreis",
+      "originalReleaseYear": 1981,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/2AisAUu4deLpNi6g6qlTLC",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 28,
+      "title": "und der Doppelgänger",
+      "originalReleaseYear": 1981,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/7Dbd2rya9glmBLVxclcU4d",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 29,
+      "title": "Die Originalmusik",
+      "originalReleaseYear": 1982,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/5JHijjtr65MjdNOnNvD3Ec",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 30,
+      "title": "und das Riff der Haie",
+      "originalReleaseYear": 1982,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/0zV9pnaXLuogDr6prsvb4M",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 31,
+      "title": "und das Narbengesicht",
+      "originalReleaseYear": 1983,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/0tPetsUWuZIC0E85x6eVN5",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 32,
+      "title": "und der Ameisenmensch",
+      "originalReleaseYear": 1983,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/7K3VEzD1rm0dgUGBi1i5PW",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 33,
+      "title": "und die bedrohte Ranch",
+      "originalReleaseYear": 1983,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/1imKVIfJIM0vKNymevqKjP",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 34,
+      "title": "und der rote Pirat",
+      "originalReleaseYear": 1984,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/2L18qTB1EfS4FuBk2M6QwV",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 35,
+      "title": "und der Höhlenmensch",
+      "originalReleaseYear": 1984,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/2REEfC6tVMiYv1eKMlGiOX",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 36,
+      "title": "und der Super-Wal",
+      "originalReleaseYear": 1985,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/4R24oyyqxGkczNpqWGCXBZ",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 37,
+      "title": "und der heimliche Hehler",
+      "originalReleaseYear": 1985,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/6R4gnRHXKgw2cxneWgTiEL",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 38,
+      "title": "und der unsichtbare Gegner",
+      "originalReleaseYear": 1986,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/6d3Pavm0enVICdOvBEqxYA",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 39,
+      "title": "und die Perlenvögel",
+      "originalReleaseYear": 1986,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/0AKPkUh4ElyZNipc0lZoiR",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 40,
+      "title": "und der Automarder",
+      "originalReleaseYear": 1986,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/2IIw1KESZrJQBFdZQAWcKY",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 41,
+      "title": "und das Volk der Winde",
+      "originalReleaseYear": 1987,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/5KUXX8H2LNsuik46M5XLx0",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 42,
+      "title": "und der weinende Sarg",
+      "originalReleaseYear": 1987,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/24bba3w45LGGm7ps3qonkc",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 43,
+      "title": "und der höllische Werwolf",
+      "originalReleaseYear": 1988,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/48QVzskevXtA0KpJjXzvb1",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 44,
+      "title": "und der gestohlene Preis",
+      "originalReleaseYear": 1988,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/6JNNLdq9ELeKENK3RmxLWQ",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 45,
+      "title": "und das Gold der Wikinger",
+      "originalReleaseYear": 1989,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/39mWWzaUZp0AXyN9Vnp4od",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 46,
+      "title": "und der schrullige Millionär",
+      "originalReleaseYear": 1989,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/6YX4i7aMCYmn20zvAFM3lG",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 47,
+      "title": "und der giftige Gockel",
+      "originalReleaseYear": 1989,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/3iWNsrEs9D0FFlKFfscdvL",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 48,
+      "title": "und die gefährlichen Fässer",
+      "originalReleaseYear": 1989,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/5IRxm1lo35PttzU8YLslZy",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 49,
+      "title": "und die Comic-Diebe",
+      "originalReleaseYear": 1990,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/7t2SteAH5OnLLC1ghTAmka",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 50,
+      "title": "und der verschwundene Filmstar",
+      "originalReleaseYear": 1991,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/6DKfjDIB1BSYRGAi2YJYm3",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 51,
+      "title": "und der riskante Ritt",
+      "originalReleaseYear": 1991,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/71kiy6INV3LzsCddpTZoHf",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 52,
+      "title": "und die Musikpiraten",
+      "originalReleaseYear": 1991,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/3pXJh2A9gYzNt22rEIE5q7",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 53,
+      "title": "und die Automafia",
+      "originalReleaseYear": 1991,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/0F9ebKwTd5RNZZOu49lWuF",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 54,
+      "title": "Gefahr im Verzug",
+      "originalReleaseYear": 1992,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/1Fg15cBLFliy6Kr60QqRan",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 55,
+      "title": "Gekaufte Spieler",
+      "originalReleaseYear": 1992,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/4oH2GUWlSSsSgVkxyPVHX1",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 56,
+      "title": "Angriff der Computer-Viren",
+      "originalReleaseYear": 1992,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/3fotka2Hbq0N7V9KKWIDdw",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 57,
+      "title": "Tatort Zirkus",
+      "originalReleaseYear": 1994,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/5W6dRiaeSVE7zUBYHbepak",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 58,
+      "title": "und der verrückte Maler",
+      "originalReleaseYear": 1994,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/6DWykdlgf60Mq02hPAGYVD",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 59,
+      "title": "Giftiges Wasser",
+      "originalReleaseYear": 1994,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/2qcA1EqAoUsqxXqIivY6Zc",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 60,
+      "title": "Dopingmixer",
+      "originalReleaseYear": 1994,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/7cBoiWgh1bTMZmCwJE0eMu",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 61,
+      "title": "und die Rache des Tigers",
+      "originalReleaseYear": 1995,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/26M4ktHp3isOX6XJazAxPn",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 62,
+      "title": "Spuk im Hotel",
+      "originalReleaseYear": 1995,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/0biXUv1uGUaVsPcw8nAZCY",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 63,
+      "title": "Fußball-Gangster",
+      "originalReleaseYear": 1995,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/5GPTZKrD7eaCp9p6VOBuIN",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 64,
+      "title": "Geisterstadt",
+      "originalReleaseYear": 1995,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/0tmMvsGyWRzVckCYgkvve3",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 65,
+      "title": "Diamantenschmuggel",
+      "originalReleaseYear": 1995,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/62z7yW4RKhhuAp0RklmNvc",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 66,
+      "title": "und die Schattenmänner",
+      "originalReleaseYear": 1995,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/6qj4LD0zotutkIgEg9OvDj",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 67,
+      "title": "und das Geheimnis der Särge",
+      "originalReleaseYear": 1996,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/7Hjk98j1FSrHV5IHWmeeFh",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 68,
+      "title": "und der Schatz im Bergsee",
+      "originalReleaseYear": 1996,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/21pUsEhxssm6fvumGFmi35",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 69,
+      "title": "Späte Rache",
+      "originalReleaseYear": 1996,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/2erJcBofKBO6GFMqDPppsU",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 70,
+      "title": "Schüsse aus dem Dunkel",
+      "originalReleaseYear": 1996,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/4mlQEwk6I0XuksZCYTtatz",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 71,
+      "title": "Die verschwundene Seglerin",
+      "originalReleaseYear": 1996,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/6EEN6onzbHIOxnwUkGfKhv",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 72,
+      "title": "Dreckiger Deal",
+      "originalReleaseYear": 1996,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/2GQjkF0ceIse6jVZkUuAQc",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 73,
+      "title": "Poltergeist",
+      "originalReleaseYear": 1997,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/1K8kXLhNnHSdPvtUwf74DE",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 74,
+      "title": "und das brennende Schwert",
+      "originalReleaseYear": 1997,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/69VLqtWA1bpguYRCFRAxQl",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 75,
+      "title": "Die Spur des Raben",
+      "originalReleaseYear": 1997,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/2IqfdlQamN3vCWN3CKLEVI",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 76,
+      "title": "Stimmen aus dem Nichts",
+      "originalReleaseYear": 1997,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/6RDPGc2budsdTw1lj8f2O5",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 77,
+      "title": "Pistenteufel",
+      "originalReleaseYear": 1997,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/3CMN8Y4kjoG4sFwlOEpfsV",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 78,
+      "title": "Das leere Grab",
+      "originalReleaseYear": 1998,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/6t7Y1H4dUM0d4JycenVskN",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 79,
+      "title": "Im Bann des Voodoo",
+      "originalReleaseYear": 1998,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/1rDYlXZy6vN4wqqQ6buqOr",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 80,
+      "title": "Geheimakte Ufo",
+      "originalReleaseYear": 1998,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/4izXuApLzBWtWHrFqgcrxL",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 81,
+      "title": "Verdeckte Fouls",
+      "originalReleaseYear": 1998,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/2s5u6hCaMpTIvZtBRvQzha",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 82,
+      "title": "Die Karten des Bösen",
+      "originalReleaseYear": 1998,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/7iysTnwaaFrPPWAuUyyi0c",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 83,
+      "title": "Meuterei auf hoher See",
+      "originalReleaseYear": 1999,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/3yofHdHiOLtVZlxWCZ4XBB",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 84,
+      "title": "Musik des Teufels",
+      "originalReleaseYear": 1999,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/3bhsXwKIDwVK5LTkDCICp0",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 85,
+      "title": "Feuerturm",
+      "originalReleaseYear": 1999,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/2eeodcwD9HXpcA2rvoFkIq",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 86,
+      "title": "Nacht in Angst",
+      "originalReleaseYear": 1999,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/4uF9MjchYgq5jjPi5x5YZy",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 87,
+      "title": "Wolfsgesicht",
+      "originalReleaseYear": 1999,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/1KpWkUQaj5ECJsrb8SrPl4",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 88,
+      "title": "Vampir im Internet",
+      "originalReleaseYear": 1999,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/3CZCwdMpj2jnjI43ZlnY5T",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 89,
+      "title": "Tödliche Spur",
+      "originalReleaseYear": 2000,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/3TcIn19pVz5LXE8UleuLuX",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 90,
+      "title": "Der Feuerteufel",
+      "originalReleaseYear": 2000,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/2dlgtHB8z7ZhSl1fsSb0Ic",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 91,
+      "title": "Labyrinth der Götter",
+      "originalReleaseYear": 2000,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/0Jh7gzQaOscoFndb3raq2l",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 92,
+      "title": "Todesflug",
+      "originalReleaseYear": 2000,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/7yMRFgR8FRyWwiLHzQQa2B",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 93,
+      "title": "und das Geisterschiff",
+      "originalReleaseYear": 2000,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/7a9rwqPkVdU4FC2cWFudVO",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 94,
+      "title": "Das schwarze Monster",
+      "originalReleaseYear": 2000,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/3UHj03eU7OnDuMVCTLbmcj",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 95,
+      "title": "Botschaft von Geisterhand",
+      "originalReleaseYear": 2001,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/4KEZWleMTT8lDaQDLgozFc",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 96,
+      "title": "und der rote Rächer",
+      "originalReleaseYear": 2001,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/5ub4r9Q0YVMrWuOEesu6dR",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 97,
+      "title": "Insektenstachel",
+      "originalReleaseYear": 2001,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/2bfJa4PRKVb7as86HZv8Df",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 98,
+      "title": "Tal des Schreckens",
+      "originalReleaseYear": 2001,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/4C4o7tHpT20QrdsvmI70uI",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 99,
+      "title": "Rufmord",
+      "originalReleaseYear": 2001,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/3haGZZ8x7PyaGxiqcLmLf9",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 100,
+      "title": "Toteninsel",
+      "originalReleaseYear": 2001,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/6zwBnyiy9Hy9TAser0DOuL",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      },
+      "multipartReviewRequired": true
+    },
+    {
+      "episodeNumber": 101,
+      "title": "und das Hexen-Handy",
+      "originalReleaseYear": 2001,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/1DZAe0qMw8Pq9EPoX6gETA",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 102,
+      "title": "Doppelte Täuschung",
+      "originalReleaseYear": 2002,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/3NYWEuwAPt4PIJ4OeNxmzO",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 103,
+      "title": "Das Erbe des Meisterdiebes",
+      "originalReleaseYear": 2002,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/4ADdmpObDUmBdvyJ9oNz5o",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 104,
+      "title": "Gift per E-Mail",
+      "originalReleaseYear": 2002,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/6joRNVLN69v3eSnxM86BSM",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 105,
+      "title": "Der Nebelberg",
+      "originalReleaseYear": 2002,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/6Mi4Smq7Fn8qNOg6Xnf0In",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 106,
+      "title": "Der Mann ohne Kopf",
+      "originalReleaseYear": 2002,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/4eX1wH67TDcYPZ1ZsjtPb6",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 107,
+      "title": "und der Schatz der Mönche",
+      "originalReleaseYear": 2003,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/3kBby5GJMI4U97XljKcPFD",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 108,
+      "title": "Die sieben Tore",
+      "originalReleaseYear": 2003,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/3v4W4AFaI8uO7J88ojaSkS",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 109,
+      "title": "Gefährliches Quiz",
+      "originalReleaseYear": 2003,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/4RZllDAKF3DeDz6jZJFXTa",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 110,
+      "title": "Panik im Park",
+      "originalReleaseYear": 2003,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/1OBHPhBUih26oQTqxLvJTQ",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 111,
+      "title": "Die Höhle des Grauens",
+      "originalReleaseYear": 2003,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/7b9OiVsktCZyldiAnjkVDx",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 112,
+      "title": "Schlucht der Dämonen",
+      "originalReleaseYear": 2003,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/0WBhXS0uAYuL1sYb6vjYeS",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 113,
+      "title": "Das Auge des Drachen",
+      "originalReleaseYear": 2003,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/3bFvjy9IyWd7GrzN2dr0Hi",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 114,
+      "title": "Die Villa der Toten",
+      "originalReleaseYear": 2004,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/5L2KCw21QT3JKg1KKuqSeF",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 115,
+      "title": "Auf tödlichem Kurs",
+      "originalReleaseYear": 2004,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/5Hafee7JOUqNVqtsrCtrTZ",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 116,
+      "title": "Codename: Cobra",
+      "originalReleaseYear": 2004,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/3piMnopGsrEAKd1EZxsU3i",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 117,
+      "title": "Der finstere Rivale",
+      "originalReleaseYear": 2004,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/3rxr4SLE2EG0EAlpSeI99o",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 118,
+      "title": "Das düstere Vermächtnis",
+      "originalReleaseYear": 2004,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/1GKXpMQRKEyZI8pL62VUIP",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 119,
+      "title": "Der geheime Schlüssel",
+      "originalReleaseYear": 2004,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/7rPDg8NlFJ1a2HMTQvVaB2",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 120,
+      "title": "Der schwarze Skorpion",
+      "originalReleaseYear": 2005,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/6fVTJQKJBku1yaOmZOnfwg",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 121,
+      "title": "Spur ins Nichts",
+      "originalReleaseYear": 2008,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/6d21lwV9Imn3ObWUyV1UN2",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 122,
+      "title": "und der Geisterzug",
+      "originalReleaseYear": 2008,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/68NWcgqeCQMZ3QcPJXBhzH",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 123,
+      "title": "Fußballfieber",
+      "originalReleaseYear": 2008,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/3HgetGSMzg6bGM6b67YZcj",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 124,
+      "title": "Geister-Canyon",
+      "originalReleaseYear": 2008,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/0LoesJ9VnJPrlvIDz4u4Xt",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 125,
+      "title": "Feuermond",
+      "originalReleaseYear": 2008,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/0sIRyuExi7jBQmOpHyyY78",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      },
+      "multipartReviewRequired": true
+    },
+    {
+      "episodeNumber": 126,
+      "title": "Schrecken aus dem Moor",
+      "originalReleaseYear": 2008,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/0AnyLaLPx339iGaxjqVfob",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 127,
+      "title": "Schwarze Madonna",
+      "originalReleaseYear": 2008,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/0mp5HVWlYinEYa7Y4Q2vau",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 128,
+      "title": "Schatten über Hollywood",
+      "originalReleaseYear": 2009,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/3XXYXmCEe185oHxigCRo97",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 129,
+      "title": "SMS aus dem Grab",
+      "originalReleaseYear": 2009,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/1lD4RdnibVS7QhtZqCal9E",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 130,
+      "title": "Der Fluch des Drachen",
+      "originalReleaseYear": 2009,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/5l5CFSjzSdhbflqmplcTFX",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 131,
+      "title": "Haus des Schreckens",
+      "originalReleaseYear": 2009,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/4eorcDi9eRfsi7X0A91Z7u",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 132,
+      "title": "Spuk im Netz",
+      "originalReleaseYear": 2009,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/23wcElHGWpunC23ggr4PcW",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 133,
+      "title": "Fels der Dämonen",
+      "originalReleaseYear": 2009,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/1juMQy6yZVmk9Za6HeiicB",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 134,
+      "title": "Der tote Mönch",
+      "originalReleaseYear": 2009,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/1Cta130Rwp5vH1ddfAChbU",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 135,
+      "title": "Fluch des Piraten",
+      "originalReleaseYear": 2009,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/0TmWLedytkxVuP9b5Hqeqq",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 136,
+      "title": "und das versunkene Dorf",
+      "originalReleaseYear": 2010,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/5HiWGQmaCRaxdaon49Iw9S",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 137,
+      "title": "Pfad der Angst",
+      "originalReleaseYear": 2010,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/3m7fR2wOkytZHq9m4QeBkB",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 138,
+      "title": "Die geheime Treppe",
+      "originalReleaseYear": 2010,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/79enDMGQWH7LQ5weNB96g7",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 139,
+      "title": "Das Geheimnis der Diva",
+      "originalReleaseYear": 2010,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/6RJf8I60kNhnYxlnw7eTGv",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 140,
+      "title": "Stadt der Vampire",
+      "originalReleaseYear": 2010,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/3HxAtK23R2gFkW000mdaFT",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 141,
+      "title": "und die Fußball-Falle",
+      "originalReleaseYear": 2010,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/6gxj68DOHRSVlEM4xzwtRy",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 142,
+      "title": "Tödliches Eis",
+      "originalReleaseYear": 2010,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/71moidSHTwJsc2N70axEce",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 143,
+      "title": "und die Poker-Hölle",
+      "originalReleaseYear": 2010,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/4Y7Pxv7pzLmKVJowmBwOkd",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 144,
+      "title": "Zwillinge der Finsternis",
+      "originalReleaseYear": 2011,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/2RxTF6MhAVOtudVNOyHTQz",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 145,
+      "title": "und die Rache der Samurai",
+      "originalReleaseYear": 2011,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/6TjzBTmeDakBgh5NOGj1BC",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 146,
+      "title": "Der Biss der Bestie",
+      "originalReleaseYear": 2011,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/3D9Jf4mdOBoeyrKpffYBvy",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 147,
+      "title": "Grusel auf Campbell Castle",
+      "originalReleaseYear": 2011,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/35aU9bfmxPGdjiRA4JMuFd",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 148,
+      "title": "und die feurige Flut",
+      "originalReleaseYear": 2011,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/2uOsf31oenHRd4DVxCSjn9",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 149,
+      "title": "Der namenlose Gegner",
+      "originalReleaseYear": 2011,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/7K7dfMc3VwHOKtENI1BWTD",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 150,
+      "title": "Geisterbucht",
+      "originalReleaseYear": 2011,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/6cPgVsZ6TPyVIP9BHP5ty5",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      },
+      "multipartReviewRequired": true
+    },
+    {
+      "episodeNumber": 151,
+      "title": "Schwarze Sonne",
+      "originalReleaseYear": 2012,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/3u0OSCwiOblOhm4dKjwLN5",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 152,
+      "title": "Skateboardfieber",
+      "originalReleaseYear": 2012,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/5iNeANVy4supl8HowB9V2h",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 153,
+      "title": "und das Fußballphantom",
+      "originalReleaseYear": 2012,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/7nxSEeJiQwI34VwnWT83C9",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 154,
+      "title": "Botschaft aus der Unterwelt",
+      "originalReleaseYear": 2012,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/3uggg8gNlh1kpBxLeOfFTV",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 155,
+      "title": "und der Meister des Todes",
+      "originalReleaseYear": 2012,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/623V90QowsF4WSqV3cHGKf",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 156,
+      "title": "Im Netz des Drachen",
+      "originalReleaseYear": 2012,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/78wUIvkGT2CdWW0ngeEy8V",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 157,
+      "title": "Im Zeichen der Schlangen",
+      "originalReleaseYear": 2012,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/0pdXEEgKjfh4H0aZg4IOTS",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 158,
+      "title": "und der Feuergeist",
+      "originalReleaseYear": 2012,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/3uFt95otJjaxH8o40tPtIS",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 159,
+      "title": "Nacht der Tiger",
+      "originalReleaseYear": 2013,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/4rCAnDrNJ96srnBEoA0ISj",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 160,
+      "title": "Geheimnisvolle Botschaften",
+      "originalReleaseYear": 2013,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/2F6VxgWbGCUpTU9ux6Dtbi",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 161,
+      "title": "Die blutenden Bilder",
+      "originalReleaseYear": 2013,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/1GEzdjI5N25iuGjvypRscs",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 162,
+      "title": "und der schreiende Nebel",
+      "originalReleaseYear": 2013,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/7beppYTqtHAEPKoXyodssF",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 163,
+      "title": "und der verschollene Pilot",
+      "originalReleaseYear": 2013,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/4fv0pPN7ZjbUiejSTxTPZh",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 164,
+      "title": "Fußball-Teufel",
+      "originalReleaseYear": 2013,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/3An657Q0wkVp4nIDg2zpcB",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 165,
+      "title": "Im Schatten des Giganten",
+      "originalReleaseYear": 2013,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/4izJKxYT4fTwIZjoXNgkX7",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 166,
+      "title": "und die brennende Stadt",
+      "originalReleaseYear": 2014,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/427kScPIeUSfoNKCNercMC",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 167,
+      "title": "und das blaue Biest",
+      "originalReleaseYear": 2014,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/7kskBahbrQWCOiaXKuoPjE",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 168,
+      "title": "GPS-Gangster",
+      "originalReleaseYear": 2014,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/77aawQqgLQZxPb9kwSg0JR",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 169,
+      "title": "Die Spur des Spielers",
+      "originalReleaseYear": 2014,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/5PEHeYcUhz1Aq02ZB1pUgJ",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 170,
+      "title": "Straße des Grauens",
+      "originalReleaseYear": 2014,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/62CKj2RCiWDDUtBWTn4KxQ",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 171,
+      "title": "und das Phantom aus dem Meer",
+      "originalReleaseYear": 2014,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/6YbaUGc6ZeR1YnDFGQJV8F",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 172,
+      "title": "und der Eisenmann",
+      "originalReleaseYear": 2014,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/6Anfub4AoVHg9bhJ7js0L0",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 173,
+      "title": "Dämon der Rache",
+      "originalReleaseYear": 2015,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/2ALDCHCHdawewN1sduWVQQ",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 174,
+      "title": "und das Tuch der Toten",
+      "originalReleaseYear": 2015,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/5RoL0jdWMoJ8KRFVOeFYtX",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 175,
+      "title": "Schattenwelt",
+      "originalReleaseYear": 2015,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/4uggmrJ3Xpm1e2tcz6laze",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      },
+      "multipartReviewRequired": true
+    },
+    {
+      "episodeNumber": 176,
+      "title": "und der gestohlene Sieg",
+      "originalReleaseYear": 2015,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/4qbxSVpr3NxRjdIVC411ue",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 177,
+      "title": "Der Geist des Goldgräbers",
+      "originalReleaseYear": 2015,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/0w6Khy7kpqTXrEDITf0rZ0",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 178,
+      "title": "Der gefiederte Schrecken",
+      "originalReleaseYear": 2015,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/3w5glP0mzKfTanzXpAjN27",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 179,
+      "title": "Die Rache des Untoten",
+      "originalReleaseYear": 2016,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/4IZ7Lsm5le7HJPtaGLCrjO",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 180,
+      "title": "und die flüsternden Puppen",
+      "originalReleaseYear": 2016,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/6tioH9PNiZbmUT54MsiX5k",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 181,
+      "title": "Das Kabinett des Zauberers",
+      "originalReleaseYear": 2016,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/18xyskqkEGnVfVFhznkFIK",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 182,
+      "title": "Im Haus des Henkers",
+      "originalReleaseYear": 2016,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/4zCPToY7AoTqvOKf4HRqAN",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 183,
+      "title": "und der letzte Song",
+      "originalReleaseYear": 2016,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/1qhlRmclvYWkrYkLnFxFZN",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 184,
+      "title": "und der Hexengarten",
+      "originalReleaseYear": 2016,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/5B7w9vkfh979tEyzwkLk9k",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 185,
+      "title": "und der Mann ohne Augen",
+      "originalReleaseYear": 2017,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/7eHh5PAxQBt5KBWzd3a10G",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 186,
+      "title": "Insel des Vergessens",
+      "originalReleaseYear": 2017,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/5kevid18ttcAPK1vk0kLtc",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 187,
+      "title": "und das silberne Amulett",
+      "originalReleaseYear": 2017,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/6uj8JeIgluMibSu8Divkbh",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 188,
+      "title": "Signale aus dem Jenseits",
+      "originalReleaseYear": 2017,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/22soWryC08ctyMNb6NrMGD",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 189,
+      "title": "und der unsichtbare Passagier",
+      "originalReleaseYear": 2017,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/02MXdFaVMz0qQJjmivjI8g",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 190,
+      "title": "und die Kammer der Rätsel",
+      "originalReleaseYear": 2017,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/100ZHoBX994GlckxjoGpma",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 191,
+      "title": "Verbrechen im Nichts",
+      "originalReleaseYear": 2018,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/2ICtKWqLqMBTzi7UeByhKd",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 192,
+      "title": "Im Bann des Drachen",
+      "originalReleaseYear": 2018,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/1qag2AiFcxXU1UaIgrDFff",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 193,
+      "title": "Schrecken aus der Tiefe",
+      "originalReleaseYear": 2018,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/4m6VlVOWfrUVhWWrueMo7p",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 194,
+      "title": "und die Zeitreisende",
+      "originalReleaseYear": 2018,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/2oKngJQA5TdxF5QcP3uZEf",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 195,
+      "title": "Im Reich der Ungeheuer",
+      "originalReleaseYear": 2018,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/3pbXIzVk7CA5VM2ltxu9TN",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 196,
+      "title": "Geheimnis des Bauchredners",
+      "originalReleaseYear": 2018,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/39a7bHWZyWPxwukCHPrTly",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 197,
+      "title": "Im Auge des Sturms",
+      "originalReleaseYear": 2019,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/0GRoTtX1wI16M7GSnnN96R",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 198,
+      "title": "Die Legende der Gaukler",
+      "originalReleaseYear": 2019,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/4piiNuehCc4VjN8NBIcnRt",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 199,
+      "title": "und der grüne Kobold",
+      "originalReleaseYear": 2019,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/7bTKP2hU0LRks1bXN1R7ko",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      }
+    },
+    {
+      "episodeNumber": 200,
+      "title": "Feuriges Auge",
+      "originalReleaseYear": 2019,
+      "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/09Ckx1JLgPsQHHGuSIt2j3",
+      "trackCount": null,
+      "tracks": [],
+      "verification": {
+        "title": "dreimetadaten Serie.json",
+        "originalReleaseYear": "dreimetadaten Serie.json",
+        "spotifyAlbumUrl": "Aus dreimetadaten Serie.json (links.spotify / ids.spotify), Spotify-App noch nicht einzeln getestet",
+        "trackCount": "Nicht benötigt für Albumweiterleitung",
+        "tracks": "Nicht benötigt für Albumweiterleitung"
+      },
+      "multipartReviewRequired": true
     }
   ]
 }
